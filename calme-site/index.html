@@ -1,0 +1,1762 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-F9J7Y727XL"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  // 本番ドメイン以外（localhost・Netlifyのプレビューなど）では計測しない。
+  // 表示検証のアクセスがGA4に混ざり、拠点ページの表示回数が実態と乖離したため（2026-08-11）
+  if (/(^|\.)calme-salon\.jp$/.test(location.hostname)) {
+    gtag('config', 'G-F9J7Y727XL');
+  }
+</script>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>船橋・千葉・成田のリンパマッサージ｜男性セラピスト・女性専用の個室サロン｜Calme</title>
+<meta name="description" content="船橋・千葉・成田の女性専用リンパマッサージ・リラクゼーションサロンCalme(カルム)。男性セラピストの深く安定した圧で、ただ身を委ねる時間へ。完全個室、初回20%OFF。" />
+<meta name="theme-color" content="#3D4F3E" />
+
+<link rel="preload" as="image" href="img/m/treat-leg-ambient.webp" media="(max-width:767px)" fetchpriority="high" />
+<link rel="preload" as="image" href="img/oil-glow.webp" media="(min-width:768px)" fetchpriority="high" />
+<link rel="preload" as="font" type="font/woff2" href="assets/fonts/notosansjp-400.woff2" crossorigin><link rel="stylesheet" href="assets/fonts.css?v=1">
+
+<template id="__bundler_thumbnail" data-bg-color="#3D4F3E">
+  <svg viewBox="0 0 600 600" xmlns="http://www.w3.org/2000/svg">
+    <rect width="600" height="600" fill="#3D4F3E"/>
+    <rect x="120" y="180" width="360" height="240" fill="none" stroke="#B8975A" stroke-width="1"/>
+    <circle cx="300" cy="270" r="18" fill="none" stroke="#B8975A" stroke-width="2"/>
+    <path d="M295 254 a18 18 0 1 0 0 32 a14 14 0 1 1 0 -32 z" fill="#B8975A"/>
+    <text x="300" y="340" font-family="Cormorant Garamond, serif" font-size="56" fill="#F5F0E8" text-anchor="middle" letter-spacing="3">Calme</text>
+    <text x="300" y="380" font-family="Cormorant Garamond, serif" font-size="13" fill="#B8975A" text-anchor="middle" letter-spacing="6" font-style="italic">DEEP LYMPH · EST. 2026</text>
+  </svg>
+</template>
+
+<style>
+  :root{--gold-lift:#D1BC94;--gold-ink:#725B31;--on-gold:#1F2A20;
+    --green:#3D4F3E;
+    --green-deep:#2E3D2F;
+    --green-soft:#4F6450;
+    --cream:#F5F0E8;
+    --cream-warm:#EFE7DA;
+    --cream-deep:#E6DCC9;
+    --gold:#B8975A;
+    --gold-soft:#C9AD78;
+    --ink:#2A322A;
+    --muted:#5C6357;
+    --line:rgba(184,151,90,.35);
+
+    --serif-en:"Cormorant Garamond", "Noto Serif JP", serif;
+    --serif-jp:"Noto Serif JP", "Cormorant Garamond", serif;
+    /* 本文は読みやすさを優先してゴシック。見出しとアクセントは明朝のまま（2026-11-09 オーナー指示） */
+    --sans-jp:"Noto Sans JP","Hiragino Sans","Hiragino Kaku Gothic ProN",sans-serif;
+
+    --bottom-cta:84px;
+  }
+
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  html,body{margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:var(--sans-jp);
+    color:var(--ink);
+    background:var(--cream);
+    font-weight:400;
+    line-height:1.9;
+    letter-spacing:.05em;
+    font-size:15px;
+    -webkit-font-smoothing:antialiased;
+    text-rendering:optimizeLegibility;
+    padding-bottom:var(--bottom-cta);
+    overflow-x:hidden;
+  }
+  h1,h2,h3,h4,h5,h6{font-family:var(--serif-jp)}
+  img{max-width:100%;height:auto;display:block}
+  a{color:inherit;text-decoration:none}
+  button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+
+  /* ---------- Type ---------- */
+  .en{font-family:var(--serif-en);font-weight:400;font-style:italic;letter-spacing:.18em}
+
+  h1,h2,h3,h4{margin:0;font-weight:500}
+
+  /* ---------- Layout ---------- */
+  .wrap{padding:0 24px}
+  section{padding:68px 0;position:relative}
+  @media (min-width:480px){
+    body{font-size:16px}
+    section{padding:96px 0}
+    .wrap{padding:0 32px}}
+
+  .eyebrow{
+    display:inline-flex;align-items:center;gap:14px;
+    color:var(--gold-ink);
+    font-family:var(--serif-en);
+    font-size:11px;letter-spacing:.4em;text-transform:uppercase;
+    margin-bottom:24px;
+  }
+  .eyebrow::before,.eyebrow::after{
+    content:"";width:24px;height:1px;background:var(--gold);opacity:.7;
+  }
+  .eyebrow.left::before{display:none}
+  .eyebrow.left{padding-left:0}
+
+  /* moon glyph */
+  .moon{
+    width:18px;height:18px;display:inline-block;position:relative;flex:none;
+  }
+  .moon::before{
+    content:"";position:absolute;inset:0;border-radius:50%;
+    box-shadow: inset -5px -1px 0 0 var(--gold);
+  }
+
+  /* ---------- Top Bar ---------- */
+  .topbar{
+    position:fixed;top:0;left:0;right:0;z-index:60;
+    padding:14px 18px 14px 22px;
+    display:flex;align-items:center;justify-content:space-between;
+    background:linear-gradient(to bottom, rgba(61,79,62,.92), rgba(61,79,62,.78) 70%, rgba(61,79,62,0));
+    backdrop-filter:blur(8px);
+    -webkit-backdrop-filter:blur(8px);
+    color:var(--cream);
+    transition:background .4s ease, padding .3s ease;
+  }
+  .topbar.solid{
+    background:rgba(61,79,62,.96);
+    padding:10px 18px 10px 22px;
+    box-shadow:0 1px 0 rgba(184,151,90,.18);
+  }
+  .topbar .brand{
+    font-family:var(--serif-en);font-size:22px;letter-spacing:.06em;
+    display:flex;align-items:center;gap:8px;color:var(--cream);
+  }
+  .topbar .brand .moon{width:14px;height:14px}
+  .topbar .brand .moon::before{box-shadow: inset -4px -1px 0 0 var(--gold)}
+
+  .topbar-actions{display:flex;align-items:center;gap:12px}
+  .topbar-line{
+    font-family:var(--serif-jp);font-weight:500;font-size:13px;letter-spacing:.08em;
+    color:var(--on-gold);background:var(--gold);
+    padding:9px 16px;border-radius:2px;
+    box-shadow:0 6px 16px -8px rgba(184,151,90,.8);
+    transition:background .25s ease,transform .2s ease;
+    white-space:nowrap;
+  }
+  .topbar-line:hover,.topbar-line:focus-visible{background:var(--gold-soft);transform:translateY(-1px)}
+
+  .navtoggle{ width:44px;height:44px;position:relative;flex:none;
+    display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;
+  }
+  .navtoggle span{
+    display:block;width:20px;height:1.5px;background:var(--cream);
+    transition:transform .3s ease, opacity .25s ease;
+  }
+  .navtoggle.open span:nth-child(1){transform:translateY(6.5px) rotate(45deg)}
+  .navtoggle.open span:nth-child(2){opacity:0}
+  .navtoggle.open span:nth-child(3){transform:translateY(-6.5px) rotate(-45deg)}
+  /* when the menu is open, hide the hamburger and use the explicit ✕ close button */
+  .navtoggle.open{opacity:0;visibility:hidden;pointer-events:none}
+
+  /* scroll progress */
+  .scroll-progress{
+    position:absolute;left:0;right:0;bottom:0;height:2px;
+    background:rgba(184,151,90,.18);           /* 全幅の薄いトラック */
+    pointer-events:none;
+  }
+  .scroll-progress::before{
+    content:"";display:block;height:100%;
+    width:var(--prog, 0%);
+    background:linear-gradient(to right, var(--gold), var(--gold-soft));
+    transition:width .1s linear;
+  }
+
+  /* nav overlay */
+  .navmenu{
+    position:fixed;top:0;left:0;right:0;z-index:55;
+    background:var(--green-deep);
+    padding:96px 28px 36px;
+    transform:translateY(-104%);
+    transition:transform .45s cubic-bezier(.2,.7,.2,1);
+    box-shadow:0 30px 60px -20px rgba(0,0,0,.5);
+    border-bottom:1px solid rgba(184,151,90,.25);
+    max-height:100vh;max-height:100svh;
+    overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;
+  }
+  .navmenu.open{transform:translateY(0)}
+  /* explicit close row at top of the menu (always reachable) */
+  .navmenu-close{
+    position:fixed;top:11px;right:16px;z-index:62;
+    width:42px;height:42px;display:flex;align-items:center;justify-content:center;
+    border-radius:50%;color:var(--cream);
+    border:1px solid rgba(184,151,90,.55);background:rgba(20,28,21,.55);
+    font-size:22px;line-height:1;
+    opacity:0;visibility:hidden;transition:opacity .3s ease,visibility .3s ease;
+  }
+  .navmenu-close.open{opacity:1;visibility:visible}
+  .navmenu-close:hover,.navmenu-close:focus-visible{background:var(--gold);color:var(--on-gold)}
+  .navmenu-list{list-style:none;margin:0 0 26px;padding:0}
+  .navmenu-list li{border-bottom:1px solid rgba(184,151,90,.16)}
+  .navmenu-list a{
+    display:flex;align-items:baseline;justify-content:space-between;gap:14px;
+    padding:15px 4px;
+    color:var(--cream);
+  }
+  .navmenu-list .ja{font-family:var(--serif-jp);font-weight:500;font-size:16px;letter-spacing:.08em}
+  .navmenu-list .en{
+    font-family:var(--serif-en);font-style:italic;font-size:12px;letter-spacing:.16em;
+    color:var(--gold-soft);
+  }
+  .navmenu-note{
+    text-align:center;margin-top:14px;
+    font-size:11px;letter-spacing:.16em;color:rgba(245,240,232,.88);
+  }
+  .navscrim{
+    position:fixed;inset:0;z-index:54;background:rgba(20,28,21,.55);
+    opacity:0;visibility:hidden;transition:opacity .4s ease,visibility .4s ease;
+    -webkit-backdrop-filter:blur(2px);backdrop-filter:blur(2px);
+  }
+  .navscrim.open{opacity:1;visibility:visible}
+
+  /* anchor offset for fixed header */
+  section[id]{scroll-margin-top:64px}
+  #top{position:absolute;top:0}
+
+  /* ---------- HERO ---------- */
+  .hero{
+    color:var(--cream);
+    /* 下の余白は固定バーのぶん。2026-10-01に浮いていた起動ボタンを
+       やめたので、160px → 96px に詰めた（空きすぎて見えていた） */
+    padding:120px 0 calc(96px + env(safe-area-inset-bottom));
+    min-height:80vh;
+    min-height:80svh;
+    display:flex;flex-direction:column;justify-content:flex-end;
+    position:relative;overflow:hidden;
+    background:var(--green-deep);
+  }
+  /* cinematic video hero */
+  .hero-photo{
+    position:absolute;left:0;right:0;top:0;height:55%;z-index:0;pointer-events:none;
+    background:url("img/treat-leg-ambient.webp") center 42%/cover no-repeat;
+    transform:scale(1.06);
+    animation:heroZoom 22s ease-out forwards;
+  }
+  .hero-video{
+    position:absolute;inset:0;width:100%;height:100%;
+    object-fit:cover;object-position:center 62%;
+    display:block;
+    /* 素肌のディテールを抑え、静寂の陰影に寄せる（露出感の軽減） */
+    filter:brightness(.82) saturate(.86) contrast(1.04);
+  }
+  @keyframes heroZoom{from{transform:scale(1.12)}to{transform:scale(1)}}
+  @media (prefers-reduced-motion:reduce){.hero-photo{animation:none;transform:none}}
+  /* legibility veil + warm gold wash */
+  /* 写真は画面の上55%まで。そこから下はブランドの深緑へ落とし、
+     文字を写真の上に重ねずに読ませる（2026-09-29 デザイン更新）。 */
+  .hero-veil{
+    position:absolute;inset:0;z-index:1;pointer-events:none;
+    background:
+      linear-gradient(180deg, rgba(46,61,47,0) 0%, rgba(46,61,47,.55) 30%, #2E3D2F 58%),
+      rgba(61,79,62,.28);
+  }
+  /* fine film grain over the photo */
+  .hero-grain{
+    position:absolute;inset:0;z-index:1;pointer-events:none;opacity:.55;
+    background-image:repeating-linear-gradient(115deg, rgba(245,240,232,.018) 0 1px, transparent 1px 4px);
+  }
+  .hero-inner{position:relative;z-index:2;text-align:center;padding:0 26px}
+  /* ヒーローのサブコピー。見出しと競らないよう1段落とす（2026-10-27） */
+  .hero-lead{
+    max-width:30ch;margin:16px auto 0;
+    font-size:14px;line-height:2;letter-spacing:.05em;
+    color:rgba(245,240,232,.84);
+  }
+  @media (max-width:767px){
+    .hero-lead{font-size:13.5px;line-height:1.95;margin-top:14px}
+  }
+
+  .hero h1{
+    font-family:var(--serif-jp);
+    font-weight:500;
+    font-size:clamp(27px, 7.4vw, 50px);
+    line-height:1.32;
+    letter-spacing:.06em;
+    margin:0 0 24px;
+    color:var(--cream);
+    text-shadow:0 2px 28px rgba(16,22,16,.55);
+  }
+  .hero h1 .accent{color:var(--gold-soft)}
+
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:10px;
+    padding:18px 28px;
+    /* 平坦なゴールドに、上から光が当たったような艶を足す（ブランド3色の範囲内） */
+    background:linear-gradient(160deg, #D0B379 0%, var(--gold) 46%, #AE8D51 100%);
+    color:var(--on-gold);
+    font-family:var(--serif-jp);
+    font-weight:500;
+    font-size:15px;letter-spacing:.16em;
+    border-radius:2px;
+    box-shadow: 0 18px 40px -18px rgba(184,151,90,.7), 0 1px 0 rgba(255,255,255,.28) inset;
+    transition:transform .25s ease, box-shadow .25s ease, background .25s ease;
+    width:100%;max-width:340px;
+  }
+  .btn:hover,.btn:focus-visible{background:var(--gold-soft);transform:translateY(-1px)}
+  .btn .price{
+    /* 欧文フォントの数字は高さが揃わないので和文に。金額と割引率はここに入る（2026-09-29） */
+    font-family:var(--serif-jp);font-size:15px;letter-spacing:.06em;
+    opacity:1;font-weight:500;
+  }
+  .btn .arrow{font-family:var(--serif-en);font-weight:400;margin-left:4px}
+
+  /* stacked CTA (hero) */
+  .btn-stack{flex-direction:column;gap:5px;padding:16px 28px}
+  .btn-stack .btn-main{
+    font-family:var(--serif-jp);font-weight:600;font-size:16px;letter-spacing:.12em;
+    display:inline-flex;align-items:center;gap:8px;white-space:nowrap;
+  }
+  .btn-stack .btn-sub{
+    /* 欧文フォントの斜体だと数字（20%OFF）の高さが揃わない。和文で組む（2026-09-29） */
+    font-family:var(--serif-jp);font-size:13px;letter-spacing:.06em;
+    color:var(--on-gold);white-space:nowrap;
+  }
+
+  .hero-cta{display:flex;flex-direction:column;align-items:center;gap:14px}
+  /* FVのボタンは2行。下の注記行を別に置かず、ボタンの中に収める */
+  .hero-cta .btn-stack{
+    display:inline-flex;flex-direction:column;gap:2px;
+    min-height:56px;padding:10px 30px;line-height:1.4;
+  }
+  .hero-cta .btn-sub{
+    font-family:var(--serif-jp);font-size:13px;letter-spacing:.06em;font-weight:400;
+  }
+  /* ヒーローのタグライン：女性専用・拠点をファーストビューで明示 */
+  .hero-tag{
+    font-family:var(--serif-jp);font-size:12.5px;letter-spacing:.14em;
+    color:#F5F0E8;margin:0 0 16px;
+    text-shadow:0 1px 14px rgba(16,22,16,.8);
+    display:inline-flex;align-items:center;gap:12px;white-space:nowrap;
+  }
+  .hero-tag::before,.hero-tag::after{
+    content:"";width:16px;height:1px;background:var(--gold-soft);opacity:.7;flex:none;
+  }
+  @media (max-width:479px){
+    .hero-tag{font-size:11.5px;letter-spacing:.1em;gap:9px}}
+  /* 320px幅（iPhone SE 第1世代など）で hero-tag が white-space:nowrap のまま
+     はみ出して切れていたため、この幅だけ字送りを詰める（2026-09-03）。
+     文言を削るとキャッチとして成立しないので、文字側で吸収している。 */
+  @media (max-width:359px){
+    .hero-tag{font-size:10.5px;letter-spacing:.05em;gap:7px}
+  }
+  /* モバイル: ヒーロー上部を深緑に沈め、露出感を抑えて静寂の陰影へ（veilの0.4は維持） */
+  @media (max-width:767px){
+    .hero-veil{
+      background:
+        linear-gradient(to bottom,
+          rgba(51,66,47,.80) 0%,
+          rgba(51,66,47,.46) 30%,
+          rgba(51,66,47,.10) 52%,
+          rgba(51,66,47,0) 66%),
+        rgba(61,79,62,.4);
+    }
+  }
+  @media (max-width:479px){
+    .hero-tag::before,.hero-tag::after{width:12px}}
+  /* 安心の「仕組み」注記＋相談ボタン（hero直下） */
+  /* 文字域の視認性確保（veilの値は変えず、下方向グラデーションのみ追加） */
+  .hero-inner::before{
+    content:"";position:absolute;left:-26px;right:-26px;bottom:-44px;top:-24px;z-index:-1;
+    background:linear-gradient(to top,rgba(16,22,16,.55) 0%,rgba(16,22,16,.28) 55%,rgba(16,22,16,0) 100%);
+    pointer-events:none;
+  }
+  @keyframes cue{
+    0%,100%{transform:scaleY(.5);opacity:.4}
+    50%{transform:scaleY(1);opacity:1}
+  }
+
+  /* ---------- Moon rituals（満ちてゆく月の演出） ---------- */
+  /* 三日月は写真の右上へ小さく添える（2026-09-29）。以前は見出しの上に大きく置いていた。 */
+  .hero-moon{
+    position:absolute;top:calc(92px + env(safe-area-inset-top));right:26px;z-index:2;
+    width:26px;height:26px;margin:0;
+    animation:moonFloat 8s ease-in-out infinite;
+  }
+  .hero-moon::before{
+    content:"";position:absolute;inset:0;border-radius:50%;
+    box-shadow:inset -13px -4px 0 0 rgba(201,173,120,.95);
+    filter:drop-shadow(0 0 12px rgba(201,173,120,.5));
+    animation:moonPhase 8s ease-in-out infinite;
+  }
+  .hero-moon::after{
+    content:"";position:absolute;inset:-7px;border-radius:50%;
+    border:1px solid rgba(201,173,120,.55);opacity:0;
+    animation:moonHalo 8s ease-out infinite;
+  }
+  @keyframes moonFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-9px)}}
+  /* 三日月がゆっくり満ちて、また欠ける */
+  @keyframes moonPhase{
+    0%,100%{box-shadow:inset -13px -4px 0 0 rgba(201,173,120,.95)}
+    50%{box-shadow:inset -4px -1px 0 0 rgba(201,173,120,1)}
+  }
+  /* 月あかりの輪が、ふわりと広がる */
+  @keyframes moonHalo{
+    0%,54%{transform:scale(.55);opacity:0}
+    68%{opacity:.75}
+    100%{transform:scale(2);opacity:0}
+  }
+
+  /* ---------- KOTOBA — 癒しのことば ---------- */
+  /* 2026-10-01：理由カードはアイコン＋見出し＋1行に。説明文を削って縦を詰めた */
+
+  @media (prefers-reduced-motion:reduce){
+    .hero-moon,.hero-moon::before,.hero-moon::after,
+    .kotoba-moon,.kotoba-moon::before,.kotoba-moon::after,
+    .kotoba .star,.kotoba-line{animation:none}}
+
+  /* ---------- Ambient fade-in（静寂への導入） ---------- */
+  @keyframes ambIn{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+  .topbar{animation:ambIn 1.1s .35s both ease}
+  .hero-inner{animation:ambIn 1.6s .7s both ease}
+  @media (prefers-reduced-motion:reduce){.topbar,.hero-inner,.scroll-cue{animation:none}}
+
+  /* おかえりなさい（リピーター向けの一言） */
+  .hero-welcome{
+    font-family:var(--serif-en);font-style:italic;font-size:13px;letter-spacing:.2em;
+    color:var(--gold-soft);margin:0 0 14px;
+  }
+  /* ファーストビューの信頼バッジ。キャッチ・バッジ・ボタンの3要素だけにする */
+  .hero-badges{
+    list-style:none;margin:0 0 22px;padding:0;
+    display:flex;gap:8px;justify-content:center;flex-wrap:wrap;
+  }
+  .hero-badges li{
+    border:1px solid rgba(201,173,120,.6);padding:6px 14px;
+    font-size:13px;letter-spacing:.06em;color:var(--cream);
+  }
+
+  /* ---------- JOURNAL — コラム ---------- */
+  .journal{background:var(--cream)}
+  .journal .head{text-align:center;margin-bottom:44px}
+  .journal h2{
+    font-family:var(--serif-en);font-style:italic;font-weight:400;
+    font-size:clamp(26px,6.5vw,32px);color:var(--green);letter-spacing:.08em;
+  }
+  .journal .sub{
+    text-align:center;font-size:12px;letter-spacing:.3em;color:var(--gold-ink);
+    font-family:var(--serif-en);text-transform:uppercase;margin-top:6px;
+  }
+  .journal-more{text-align:center;margin-top:44px}
+  .journal-more a{
+    font-family:var(--serif-en);font-style:italic;font-size:14px;letter-spacing:.1em;
+    color:var(--gold-ink);text-decoration:underline;text-underline-offset:5px;
+  }
+
+  /* 見出しの折返しを整える */
+  .head h2{text-wrap:balance}
+
+  /* ---------- SECTION 3 — Reasoning ---------- */
+
+  /* enlarged, airy key statements */
+
+  .qr-desktop{display:none}
+  @media(min-width:768px){
+    .qr-desktop{
+      display:inline-flex;align-items:center;gap:16px;margin-top:24px;text-align:left;
+      padding:14px 16px;border:1px solid rgba(184,151,90,.3);border-radius:5px;
+      background:rgba(20,28,21,.35);
+    }
+    .qr-desktop img{width:104px;height:104px;border-radius:3px;display:block}
+    .qr-desktop .qr-cap{font-size:12px;line-height:1.75;letter-spacing:.04em;color:rgba(245,240,232,.85)}
+    .qr-desktop .qr-cap span{display:block;margin-top:7px;font-size:11px;color:rgba(245,240,232,.78)}
+    .qr-desktop .qr-cap b{color:var(--gold-soft);font-weight:600;letter-spacing:.06em}}
+
+  /* ---------- SECTION 7 — Menu ---------- */
+  .menu{background:var(--cream-warm);position:relative}
+  .menu-hero{
+    margin:0 -24px 60px;
+    aspect-ratio:16/9;
+    background:url("img/treat-leg-ambient.webp") center 60%/cover no-repeat;
+    position:relative;
+  }
+  .menu-hero::after{
+    content:"";position:absolute;inset:0;
+    background:linear-gradient(180deg, rgba(46,61,47,.05) 0%, rgba(239,231,218,.0) 60%, var(--cream-warm) 100%);
+  }
+  @media (min-width:480px){
+    .menu-hero{margin:0 -32px 60px}}
+  .menu .head{text-align:center;margin-bottom:50px}
+  .menu h2{
+    font-family:var(--serif-jp);font-weight:500;
+    font-size:clamp(24px,6.4vw,30px);color:var(--green);letter-spacing:.1em;line-height:1.6;
+    margin:0 0 14px;
+  }
+  .menu .sub{
+    font-size:13px;letter-spacing:.06em;color:var(--muted);line-height:1.9;
+  }
+
+  .menu-block{margin-bottom:46px}
+
+  /* 料金は3行の比較表（2026-10-27）。
+     カード3枚だとモバイルで1,088px あり、1画面（812px）に収まらなかった。
+     とくに120分の帯バッジが単独で97px を占めていた。
+     読者がここで決めるのは「何分がいくらか」と「初回いくら引きか」の2つだけ。 */
+  .menu-rows{border-top:1px solid var(--cream-deep)}
+  /* 左＝時間と説明、右＝価格。説明が2行に折れると1行あたり22px増えるため、
+     価格の列幅を固定して左に十分な幅を残す。 */
+  .menu-row{
+    display:flex;justify-content:space-between;align-items:center;gap:12px;
+    border-bottom:1px solid var(--cream-deep);padding:17px 2px;
+  }
+  /* 120分は帯ではなく、左の罫線とうすい地色で示す（帯は単独で97px あった） */
+  .menu-row.is-featured{
+    border-left:3px solid var(--gold);
+    background:linear-gradient(90deg, rgba(184,151,90,.09), transparent 62%);
+    margin-left:-15px;padding-left:12px;
+  }
+  .mr-l{min-width:0}
+  .menu-row h3{
+    font-family:var(--serif-jp);font-weight:500;font-size:18px;
+    color:var(--green);letter-spacing:.06em;line-height:1.45;margin:0;
+  }
+  .mr-l p{
+    margin:3px 0 0;font-size:12px;line-height:1.6;color:var(--muted);letter-spacing:.02em;
+  }
+  .mr-r{flex:none;text-align:right}
+  .mr-price{
+    display:block;font-family:var(--serif-jp);font-size:23px;font-weight:600;
+    color:var(--green);line-height:1.1;white-space:nowrap;font-feature-settings:"palt";
+  }
+  .mr-first{
+    display:block;margin-top:2px;
+    font-family:var(--serif-jp);font-size:11.5px;color:var(--gold-ink);white-space:nowrap;
+  }
+  .mr-first b{font-weight:600;font-size:13px}
+  .menu-incl{
+    margin:14px 0 0;text-align:center;
+    font-size:11px;letter-spacing:.14em;color:var(--muted);line-height:1.7;
+  }
+  /* 拠点の小さなラベル */
+  .menu-where{
+    display:inline-block;margin-left:9px;padding:3px 9px;
+    background:var(--cream-deep);color:var(--gold-ink);
+    font-size:12px;letter-spacing:.04em;vertical-align:2px;
+  }
+  .menu-block{margin-bottom:0}
+  /* menu note */
+  .menu-note{
+    margin:14px 2px 0;font-size:12px;line-height:1.85;letter-spacing:.03em;
+    color:var(--muted);
+  }
+  @media (max-width:767px){
+    /* 1セクション＝1画面に収める（2026-10-27） */
+    .showcase{padding-top:26px;padding-bottom:26px}
+    .showcase .head{margin-bottom:22px}
+    .showcase .eyebrow{margin-bottom:18px}
+    .showcase .head h2{margin-bottom:14px}
+    .showcase-grid + .reveal{margin-top:14px !important}
+    .menu{padding-top:46px;padding-bottom:46px}
+    .menu .head{margin-bottom:34px}
+    .menu h2{margin-bottom:12px}
+  }
+  .step{
+    display:flex;gap:22px;padding:26px 0;align-items:center;position:relative;
+  }
+
+  /* ---------- SECTION 9 — FAQ ---------- */
+  .faq{background:var(--green-deep);color:var(--cream)}
+  .faq .head{text-align:center;margin-bottom:42px}
+  .faq h2{
+    font-family:var(--serif-en);font-style:italic;font-weight:400;
+    font-size:clamp(28px,7vw,34px);color:var(--cream);letter-spacing:.06em;margin:0 0 8px;
+  }
+  .faq .sub{
+    font-family:var(--serif-en);font-size:11px;letter-spacing:.36em;text-transform:uppercase;
+    color:var(--gold-soft);
+  }
+  .faq-item{
+    border-bottom:1px solid rgba(184,151,90,.22);
+  }
+  .faq-q{
+    width:100%;text-align:left;
+    padding:24px 36px 24px 0;
+    display:flex;align-items:flex-start;gap:14px;position:relative;
+    font-family:var(--serif-jp);font-weight:500;font-size:15px;
+    color:var(--cream);letter-spacing:.05em;line-height:1.7;
+  }
+  .faq-q .qmark{
+    font-family:var(--serif-en);font-style:italic;color:var(--gold-soft);
+    font-size:18px;flex:none;line-height:1.5;
+  }
+  .faq-q .toggle{
+    position:absolute;right:0;top:24px;width:24px;height:24px;
+    display:flex;align-items:center;justify-content:center;color:var(--gold-soft);
+    transition:transform .3s ease;
+  }
+  .faq-q .toggle::before{
+    content:"";position:absolute;width:14px;height:1px;background:currentColor;
+  }
+  .faq-q .toggle::after{
+    content:"";position:absolute;width:1px;height:14px;background:currentColor;
+    transition:transform .3s ease;
+  }
+  .faq-item.open .faq-q .toggle::after{transform:rotate(90deg)}
+  .faq-a{
+    max-height:0;overflow:hidden;transition:max-height .35s ease;
+  }
+  .faq-a-inner{
+    padding:0 0 26px 30px;
+    font-size:13.5px;line-height:2.05;letter-spacing:.04em;
+    color:rgba(245,240,232,.78);
+  }
+  .faq-a-inner .amark{
+    font-family:var(--serif-en);font-style:italic;color:var(--gold-soft);font-size:16px;
+    margin-right:10px;
+  }
+  .faq-foot{text-align:center;margin-top:34px}
+
+  /* ---------- SECTION 6 — Access ---------- */
+  .access-note{
+    max-width:38ch;margin:34px auto 0;text-align:center;
+    font-size:13.5px;line-height:2;letter-spacing:.04em;color:var(--muted);
+  }
+  .access{background:var(--cream-warm)}
+  .access .head{text-align:center;margin-bottom:46px}
+  .access h2{
+    font-family:var(--serif-jp);font-weight:500;
+    font-size:clamp(22px,5.4vw,28px);color:var(--green);letter-spacing:.1em;line-height:1.7;
+  }
+
+  /* 営業曜日：日付を持たないので毎月の更新が不要 */
+  .week{
+    background:var(--green);color:var(--cream);
+    margin-top:14px;padding:26px 18px 24px;text-align:center;
+  }
+  .week-lbl{
+    font-family:var(--serif-en);font-size:10px;letter-spacing:.36em;text-transform:uppercase;
+    color:var(--gold-lift);margin-bottom:16px;
+  }
+  .week-days{list-style:none;display:flex;justify-content:center;gap:6px;margin:0 0 18px;padding:0}
+  .week-days li{
+    flex:0 0 auto;width:38px;height:38px;border-radius:50%;
+    display:flex;align-items:center;justify-content:center;
+    border:1px solid rgba(245,240,232,.3);
+    font-family:var(--serif-jp);font-size:14px;color:rgba(245,240,232,.68);
+  }
+  .week-days li.on{
+    background:var(--gold);border-color:var(--gold);color:var(--on-gold);
+    box-shadow:0 0 0 3px rgba(184,151,90,.2);
+  }
+  .week-main{
+    font-family:var(--serif-jp);font-size:16px;letter-spacing:.09em;margin:0 0 5px;
+  }
+  .week-time{
+    font-family:var(--serif-jp);font-size:19px;letter-spacing:.11em;color:var(--gold-lift);margin:0;
+  }
+  .week-note{
+    margin:18px auto 0;max-width:26ch;
+    font-size:13px;line-height:1.95;letter-spacing:.03em;
+    color:rgba(245,240,232,.82);text-wrap:balance;
+  }
+  .week-line{
+    display:inline-block;margin-top:10px;padding:11px 2px;
+    font-size:13.5px;letter-spacing:.07em;color:var(--gold-lift);text-decoration:none;
+    border-bottom:1px solid rgba(209,188,148,.5);
+  }
+  .week-line .arrow{margin-left:4px}
+  .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+  /* サロンカードの駅名・住所・ラベルも span で auto-phrase の対象外だった。
+     「徒歩4／分」「プライベー／トサロン」のように割れる（2026-08-08 実測） */
+  .salon .info span,.salon .label,.salon-more{word-break:auto-phrase}
+  /* 320px幅で「完全予／約制」のように熟語が割れるのを防ぐ */
+  .nb{white-space:nowrap}
+
+  /* サロンはタブで切り替える（2026-09-29）。以前は自動で流れる横並びで、
+     見たいサロンを自分で選べなかった。 */
+  .salon-tabs{
+    display:grid;grid-template-columns:repeat(4,minmax(0,1fr));
+    border-bottom:1px solid var(--cream-deep);margin-bottom:22px;
+  }
+  .salon-tabs button{
+    min-height:52px;padding:0;margin-bottom:-1px;
+    border:0;border-bottom:2px solid transparent;background:transparent;
+    font-family:var(--serif-jp);font-size:16px;color:var(--muted);cursor:pointer;
+  }
+  .salon-tabs button[aria-selected="true"]{color:var(--green);font-weight:600;border-bottom-color:var(--gold)}
+  .salon-tabs button:focus-visible{outline:2px solid var(--green);outline-offset:-2px}
+  .salons{display:flex;flex-direction:column;gap:22px;margin-bottom:24px}
+  .salons [hidden]{display:none}
+  .salon{
+    background:var(--cream);border:1px solid var(--cream-deep);
+    padding:0;position:relative;overflow:hidden;
+  }
+  .salon-body{padding:26px 26px 28px}
+  
+  .salon-map{display:inline-flex;align-items:center;gap:7px;margin-top:16px;font-size:13px;letter-spacing:.06em;color:var(--gold-ink);text-decoration:none;border:1px solid var(--gold-soft,#C9AD78);border-radius:3px;padding:9px 18px;transition:background .2s,color .2s}
+  .salon-map:hover{background:var(--gold);color:var(--on-gold)}
+  .salon-map .pin{font-size:14px;line-height:1}
+  .salon-map .arrow{transition:transform .2s}
+  .salon-map:hover .arrow{transform:translateX(3px)}
+  .salon-more{
+    display:inline-flex;align-items:center;gap:6px;margin:14px 0 0 14px;
+    font-size:13px;letter-spacing:.06em;color:var(--gold-ink);text-decoration:none;
+    border-bottom:1px solid rgba(184,151,90,.5);padding:9px 2px;
+  }
+  .salon-more:hover{color:var(--gold)}
+  .salon-more .arrow{transition:transform .2s}
+  .salon-more:hover .arrow{transform:translateX(3px)}
+  @media (max-width:767px){
+    .salon-more{margin-left:0;margin-top:10px;display:flex;width:fit-content}}
+  .salon .label{
+    font-family:var(--serif-en);font-size:10px;letter-spacing:.36em;text-transform:uppercase;
+    color:var(--gold-ink);margin-bottom:12px;display:flex;align-items:center;gap:10px;
+  }
+  .salon .label::before{content:"";width:18px;height:1px;background:var(--gold)}
+  .salon h3{
+    font-family:var(--serif-jp);font-weight:500;font-size:20px;color:var(--green);
+    letter-spacing:.08em;margin:0 0 14px;line-height:1.5;
+  }
+  .salon .info{
+    font-size:13.5px;line-height:2;color:var(--ink);letter-spacing:.04em;
+  }
+  .salon .info .station{color:var(--green);font-weight:500}
+  .salon .info .addr{display:block;color:var(--muted);font-size:12.5px;margin-top:6px;letter-spacing:.04em}
+  .hours-note{
+    margin:16px 2px 0;font-size:12.5px;line-height:2;letter-spacing:.04em;
+    color:var(--muted);
+  }
+
+  /* ---------- SECTION 11 — Closing ---------- */
+  .closing{
+    background:var(--green);color:var(--cream);
+    text-align:center;
+    padding:120px 0 110px;
+    position:relative;overflow:hidden;
+  }
+  .closing::before{
+    content:"";position:absolute;left:50%;top:-120px;width:380px;height:380px;
+    transform:translateX(-50%);
+    background:radial-gradient(closest-side, rgba(184,151,90,.2), transparent 70%);
+    pointer-events:none;
+  }
+  .closing-mark{
+    width:50px;height:50px;border-radius:50%;
+    box-shadow: inset -16px -4px 0 0 var(--gold);
+    margin:0 auto 32px;
+  }
+  .closing h2{
+    font-family:var(--serif-jp);font-weight:500;
+    font-size:clamp(22px,5.8vw,33px);
+    line-height:1.65;letter-spacing:.07em;
+    color:var(--cream);margin:0 0 28px;
+  }
+  .closing h2 em{font-style:normal;color:var(--gold-soft)}
+  .closing p{
+    font-size:14.5px;line-height:2.1;letter-spacing:.06em;
+    color:rgba(245,240,232,.78);max-width:34ch;margin:0 auto 40px;
+  }
+  .closing .btn{
+    padding:22px 32px;font-size:16px;
+    background:var(--gold);
+    box-shadow: 0 24px 50px -20px rgba(184,151,90,.7);
+  }
+  .closing .btn-meta{
+    margin-top:24px;
+    font-family:var(--serif-en);font-size:11px;letter-spacing:.32em;text-transform:uppercase;
+    color:var(--gold-soft);
+  }
+  .closing .fineprint{
+    margin-top:18px;font-size:12px;letter-spacing:.16em;
+    color:rgba(245,240,232,.78);line-height:1.9;
+  }
+  /* 予約の流れとLINEでできること。中身は左寄せ、箱ごと中央に置く */
+  .closing-box{
+    max-width:330px;margin:0 auto 36px;text-align:left;
+    padding:22px 22px 24px;border:1px solid rgba(184,151,90,.3);border-radius:5px;
+    background:rgba(20,28,21,.3);
+  }
+  .closing-box .flow{margin:0}
+  .closing-welcome{
+    margin:18px 0 0;padding-top:16px;border-top:1px solid rgba(184,151,90,.22);
+    font-size:14px;line-height:1.7;color:rgba(245,240,232,.86);letter-spacing:.03em;
+  }
+
+  /* ---------- Footer ---------- */
+  footer{
+    background:var(--green-deep);color:rgba(245,240,232,.78);
+    padding:50px 24px 40px;text-align:center;
+  }
+  footer .brand{
+    font-family:var(--serif-en);font-size:26px;letter-spacing:.08em;color:var(--cream);
+    margin-bottom:6px;display:flex;align-items:center;justify-content:center;gap:10px;
+  }
+  footer .brand .moon{width:14px;height:14px}
+  footer .brand .moon::before{box-shadow: inset -4px -1px 0 0 var(--gold-soft)}
+  footer .tag{
+    font-family:var(--serif-jp);font-size:11px;letter-spacing:.28em;color:var(--gold-soft);
+    margin-bottom:26px;
+  }
+  .footer-links{
+    display:flex;flex-direction:column;align-items:center;gap:14px;
+    margin-bottom:30px;
+  }
+  .footer-links a{
+    font-family:var(--serif-jp);font-size:13px;letter-spacing:.08em;
+    color:rgba(245,240,232,.78);
+    border-bottom:1px solid transparent;padding-bottom:2px;
+    transition:color .2s ease,border-color .2s ease;
+  }
+  .footer-links a:hover,.footer-links a:focus-visible{
+    color:var(--gold-soft);border-color:rgba(184,151,90,.5);
+  }
+  footer .copy{
+    font-family:var(--serif-en);font-size:10px;letter-spacing:.32em;text-transform:uppercase;
+    color:rgba(245,240,232,.4);
+    padding-top:28px;border-top:1px solid rgba(184,151,90,.18);max-width:300px;margin:0 auto;
+  }
+
+  /* ---------- Fixed bottom CTA ---------- */
+  .stick-cta{
+    position:fixed;left:0;right:0;bottom:0;z-index:60;
+    background:linear-gradient(to top, var(--green) 78%, rgba(61,79,62,0));
+    padding:14px 18px calc(14px + env(safe-area-inset-bottom));
+    display:flex;justify-content:center;
+    transform:translateY(120%);
+    transition:transform .45s cubic-bezier(.2,.7,.2,1);
+    pointer-events:none;
+  }
+  .stick-cta.show{transform:translateY(0);pointer-events:auto}
+  .stick-cta .btn{
+    max-width:520px;width:100%;
+    padding:16px 22px;font-size:14.5px;
+    box-shadow: 0 12px 32px -10px rgba(0,0,0,.35), 0 1px 0 rgba(255,255,255,.15) inset;
+  }
+  /* hide the stick CTA when in the closing section to avoid duplicate buttons */
+  .stick-cta.in-closing{transform:translateY(120%);pointer-events:none}
+
+  /* small entrance reveals */
+  .reveal{opacity:0;transform:translateY(16px);transition:opacity .8s ease, transform .8s ease}
+  .reveal.in{opacity:1;transform:none}
+  .max-w{max-width:560px;margin:0 auto}
+
+/* --- 2026-07-02 改善パッチ --- */
+.hero-photo{background:url("img/treat-leg-ambient.webp") center 42%/cover no-repeat}
+@media (min-width:768px){.hero-photo{background-image:url("img/oil-glow.webp");background-position:center}}
+
+  /* ============== MOBILE COMPACT — 縦長解消（PC不変） ============== */
+  @media (max-width:767px){
+    /* 基本の縦余白を一段圧縮 */
+    section{padding:54px 0}
+    /* --- サロン一覧: 横スワイプ＋自動スライド --- */
+    .salons{flex-direction:row;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;padding-bottom:10px;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+    .salons::-webkit-scrollbar{display:none}
+    .salon{flex:0 0 86%;scroll-snap-align:center}
+    .salon-photo{aspect-ratio:16/9}
+    /* --- 施術写真: 縦積み3枚→横スワイプ --- */
+    .showcase-grid{flex-direction:row;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;padding-bottom:8px;scrollbar-width:none}
+    .showcase-grid::-webkit-scrollbar{display:none}
+    .shot-row{display:contents}
+    .showcase-grid .shot{flex:0 0 74%;scroll-snap-align:center}
+    .showcase-grid .shot img{aspect-ratio:4/5;width:100%;height:auto;object-fit:cover}
+    /* --- Journal: 横スワイプ --- */
+
+    /* --- メニュー: カード写真を畳み料金へ最短導線 --- */
+    /* --- エリア・見出し余白の圧縮 --- */
+
+    .access .head{margin-bottom:32px}
+    
+    /* --- メニュー深圧縮（料金一覧性は維持） --- */
+    .menu-hero{display:none}
+
+    /* --- オイルトリートメントの3枚: 横スワイプ --- */
+
+    /* --- 本文16px以上（可読性優先） --- */
+    .empathy p,.showcase .lead,.trust .t-card p,
+    .steps p,.area-cell p,.salon .addr{
+      font-size:16px;line-height:2.0;letter-spacing:.04em
+    }
+    
+    /* --- タップ領域44px以上を確保 --- */
+    a.area-link,a.journal-more>a,.journal-more a,.menu-note a,
+    .journal-guides a,.faq a,.s-foot .links a,.footer-links a,
+    .area-note a{
+      display:inline-flex;align-items:center;min-height:44px
+    }
+    .navmenu-list a{min-height:48px;display:flex;align-items:center}
+    /* --- 余白圧縮で縦の増分を相殺 --- */
+    section{padding:46px 0}
+    /* ヘッダー・閉じるボタンも44px以上に */
+    .topbar .brand,.topbar-line{min-height:44px;display:inline-flex;align-items:center}
+    
+  }
+
+  /* モバイル: 背景画像も軽量版を配信 */
+  @media (max-width:767px){
+    .hero-photo{background-image:url("img/m/treat-leg-ambient.webp")}
+    
+    .menu-hero{background-image:url("img/m/treat-leg-ambient.webp")}
+  }
+
+  .closing .lbl,.reason .gold,.showcase .gold,
+  .hero-eyebrow,.faq .eyebrow span,.btn-meta,.closing em,.reason em{color:var(--gold-lift)}
+  /* 明るい背景の上：濃いゴールド（同色相・同彩度の濃色） */
+
+  /* --- コントラスト最終調整（背景の実測値にもとづく） --- */
+  /* 深緑 #3D4F3E の上：明るいゴールドで 4.5:1 以上に */
+  .reason p.big-lead .gold,.reason .gold,.access .lbl,.closing em,.closing h2 em,.closing .btn-meta{color:var(--gold-lift)}
+  /* 深緑 #2E3D2F の上のインラインリンク（!importantでインライン指定を上書き） */
+  .faq a[style]{color:var(--gold-lift) !important}
+
+  /* 深緑背景セクション内の装飾ラベル・補助テキストは生成り／明るいゴールドに */
+  
+  .faq p[style]{color:rgba(245,240,232,.86) !important}
+  /* モバイル：横スワイプで一覧性を確保（縦の長さを抑える） */
+  
+  /* PCは3カラム（親の560px制限を解除して余裕を持たせる） */
+
+  /* ===== 施術のループ映像（video/treatment.* を置いたときだけ有効） =====
+     画面内に入るまで1バイトも取りに行かない。読み込みは lazyClip() が行う。 */
+  .clip{margin:26px 0 0;position:relative;overflow:hidden}
+  .clip video{
+    width:100%;aspect-ratio:16/10;height:auto;
+    object-fit:cover;display:block;background:var(--cream-deep);
+  }
+  .clip .tag{
+    display:block;margin-top:10px;
+    font-family:var(--serif-en);font-size:11px;letter-spacing:.28em;text-transform:uppercase;
+    color:var(--gold-ink);text-align:center;
+  }
+  @media (prefers-reduced-motion:reduce){
+    /* 動きを抑える設定の方にはポスター画像のまま静止させる */
+    .clip video{pointer-events:none}}
+
+/* ---------- アイコン（線幅1.5・currentColor・24×24） ----------
+   絵文字（🚃 📍）と文字記号（☽ ☾）を置き換えたもの。
+   端末やフォントで形が変わらず、前後の文字色をそのまま継ぐ。 */
+.ico{width:1.15em;height:1.15em;flex:none;vertical-align:-.2em;
+     fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+
+  .btn:active{transform:translateY(1px);filter:brightness(.94)}
+  .btn:focus-visible{outline:2px solid var(--cream);outline-offset:3px}
+  .stick-cta .btn:focus-visible{outline-color:var(--cream)}
+
+/* 日本語の折り返しを文節で行う（体系書 第2章）。
+   text-wrap:balance だけでは「酒々井」が「酒々／井」で割れてしまうため。
+   word-break:auto-phrase は対応ブラウザでのみ効き、非対応では従来どおり折れる（害はない）。 */
+h1,h2,h3,h4,.hero-sub,.hero-desc,.lead,.oil-phase,.oil-catch{word-break:auto-phrase}
+/* 本文は孤立行（1文字だけ残る行）を避ける */
+p,li,dd{text-wrap:pretty}
+
+/* 住所そのものからも地図を開けるように。下線で「押せる」ことを示す */
+.addr-map{
+  color:inherit; padding:13px 0;
+  text-decoration:underline;
+  text-decoration-color:rgba(184,151,90,.55);
+  text-underline-offset:4px;
+  text-decoration-thickness:1px;
+}
+.addr-map:hover,.addr-map:focus-visible{text-decoration-color:var(--gold)}
+
+/* 数字が和文に挟まる箇所は和文書体にそろえる。
+   Cormorant はオールドスタイル数字で、漢字と高さが合わず読みにくいため。
+   （英字が主体の .cap や Salon 01 などの装飾ラベルはそのまま） */
+
+/* --- アクセシビリティ（2026-08-06 追加） --- */
+/* アンカーで飛んだ見出しが上部の固定ヘッダーに隠れないようにする。WCAG 2.2 / 2.4.11 */
+h1,h2,h3,h4,[id]{scroll-margin-top:88px}
+/* 本文へスキップ。キーボード操作でフォーカスしたときだけ現れる */
+.skip-link{position:absolute;left:8px;top:-56px;z-index:200;padding:10px 18px;border-radius:2px;
+  background:var(--gold,#B8975A);color:var(--on-gold,#1F2A20);
+  font-family:"Noto Serif JP",serif;font-size:14px;letter-spacing:.06em;transition:top .18s ease}
+.skip-link:focus{top:8px}
+@media (prefers-reduced-motion:reduce){.skip-link{transition:none}}
+
+/* 日本語の禁則。長音符「ー」や小書き仮名が行頭に来るのを防ぐ（体系書 第2章） */
+html{line-break:strict}
+/* 本文も文節で折る。「確実で／す。」のような孤立行を防ぐ */
+p,li,dd,.lead,.big-lead,.hero-sub,.access-lead{word-break:auto-phrase}  /* span なので h1〜h4 の指定から漏れていた */
+  /* 2026-10-01：モバイルの上下余白を詰めた。1画面に入る情報量を増やすため。 */
+  @media (max-width:767px){
+    .trust,.menu,.steps,.faq,.access,.journal,.closing{
+      padding-top:48px;padding-bottom:48px;
+    }
+    .head{margin-bottom:26px}
+  }
+  /* LINE登録の特典。文章で説明せず、アイコン3つで見せる（2026-10-01） */
+  @media (max-width:767px){
+    .qr-desktop{display:none}}
+  /* 予約の流れ。独立セクションをやめ、LINEの案内の中に3行で置いた（2026-10-01） */
+  .flow{list-style:none;margin:18px 0 0;padding:0;display:flex;flex-direction:column;gap:8px;text-align:left}
+  .flow li{display:flex;align-items:center;gap:10px;font-size:15px;color:var(--cream)}
+  .flow-n{
+    flex:none;width:24px;height:24px;border-radius:50%;
+    border:1px solid var(--gold-soft);color:var(--gold-soft);
+    display:inline-flex;align-items:center;justify-content:center;font-size:13px;
+  }
+  /* コラムはカードをやめ、記事名の一覧に（写真と抜粋で縦を使いすぎていた） */
+  .journal-list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:2px}
+  .journal-list a{
+    display:block;padding:15px 2px;font-size:16px;line-height:1.7;
+    color:var(--green);border-bottom:1px solid var(--cream-deep);text-decoration:none;
+  }
+  .journal-more{margin:22px 0 0;text-align:center;font-size:15px}
+  .journal-more a{color:var(--gold-ink)}
+  /* 2026-10-01：縦を詰めるための調整。文章を削ったぶん、余白も合わせて詰める */
+  @media (max-width:767px){
+
+    .faq-item{padding:14px 0}
+    .salon-body{padding:18px 18px 20px}
+  }
+  /* 2026-10-01：8,000px以内に収めるための最終調整。読みやすさ（本文16px・行間）は保つ */
+  @media (max-width:767px){
+
+    .menu-note{margin:8px 0 0;font-size:13px}
+    .salon-body .info{gap:6px}
+    .faq-q{padding:14px 36px 14px 0}
+    .closing p{margin:10px 0 18px}
+    .journal-list a{padding:13px 2px}
+  }
+  /* 2026-10-01：読みやすさの下限をそろえる。注記は13px以上、タップ領域は44px以上。
+     ラベル（英字のeyebrow等）は装飾なので対象外にしている。 */
+  .navmenu-note{font-size:13px}
+  .hero-tag{font-size:13px}
+  a.inline-more,.showcase a{
+    display:inline-block;padding:12px 0;min-height:44px;line-height:20px;
+  }
+  .salon-more{display:inline-flex;align-items:center;min-height:44px}
+  .navmenu-close{min-width:44px;min-height:44px}
+  @media (max-width:767px){
+    .faq{padding-bottom:36px}
+    .access{padding-bottom:40px}
+    .menu-note+.menu-note{margin-top:4px}
+    .closing{padding-bottom:44px}}
+  @media (max-width:767px){
+    .journal{padding-bottom:36px}}
+  /* 最終CTAを1画面に収める（2026-10-27）。
+     .closing の基本ルールより後ろに置くこと。前に置くと上書きされる。 */
+  @media (max-width:767px){
+    .closing{padding-top:24px;padding-bottom:28px}
+    .closing-mark{margin-bottom:14px}
+    .closing .btn-meta{margin-top:16px}
+    .closing .fineprint{margin-top:12px}}
+  @media (max-width:767px){
+    .salon-tabs button{min-height:48px}}
+/* ---------- アクセス節を改修前の形に戻した（2026-10-26 オーナー判断）----------
+   内観写真・拠点選びの早見表・地図の埋め込みを復帰。CSSは2026-10-05の
+   未使用CSS削除で消していたぶんを戻したもの。 */
+  .pick{margin:0 0 40px}
+  .pick-h{display:flex;align-items:center;justify-content:center;gap:9px; font-family:var(--serif-jp);font-weight:500;font-size:16px;letter-spacing:.09em; line-height:1.7;color:var(--green);margin:0 0 18px;text-align:center;}
+  .pick-t{width:100%;border-collapse:collapse}
+  .pick-t thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+  .pick-t tr{display:block;background:var(--cream); border:1px solid var(--cream-deep);border-left:3px solid var(--gold); padding:15px 17px;margin-bottom:11px;}
+  .pick-t tbody tr:last-child{margin-bottom:0}
+  .pick-t th[scope=row]{display:block;text-align:left;font-weight:500; font-family:var(--serif-jp);font-size:17px;letter-spacing:.09em; color:var(--green);margin:0 0 8px;}
+  .pick-t td{display:block;margin:0;word-break:auto-phrase; font-size:13.5px;line-height:1.85;letter-spacing:.03em;color:var(--ink);}
+  .pick-t td + td{margin-top:4px;color:var(--muted)}
+  .pick-t td::before{content:attr(data-l) "　"; font-size:11px;letter-spacing:.14em;color:var(--gold-ink);}
+
+  /* ↑の基本ルール（モバイルのカード表示）より後ろに置くこと。
+     2026-10-26にアクセス節のCSSを末尾へ戻した際、この順序が逆になり、
+     PC幅でも早見表がカード表示のまま・横に22pxはみ出していた（2026-10-27 修正）。 */
+  /* 拠点選びの早見表：PCは本来の表に戻す */
+  @media (min-width:768px){
+    /* 3カラムだと親の幅では窮屈なので外へ広げる。
+       .reveal.in が transform:none を当てるため、translateX ではなく負のマージンで中央に置く。 */
+    .pick{
+      width:min(820px, calc(100vw - 64px));
+      margin-left:calc((100% - min(820px, 100vw - 64px)) / 2);
+    }
+    .pick-h{font-size:18px;margin-bottom:22px}
+    .pick-t{background:var(--cream);border:1px solid var(--cream-deep)}
+    .pick-t thead{position:static;width:auto;height:auto;clip-path:none}
+    .pick-t thead th{
+      font-family:var(--serif-en);font-weight:400;font-size:11px;letter-spacing:.26em;
+      text-transform:uppercase;color:var(--gold-ink);text-align:left;
+      padding:13px 20px;background:var(--cream-warm);border-bottom:1px solid var(--cream-deep);
+    }
+    .pick-t tr{display:table-row;border:0;padding:0;margin:0;background:none}
+    .pick-t tbody tr + tr th,.pick-t tbody tr + tr td{border-top:1px solid var(--cream-deep)}
+    .pick-t th[scope=row]{
+      display:table-cell;vertical-align:top;white-space:nowrap;
+      padding:16px 20px;margin:0;font-size:16px;border-left:3px solid var(--gold);
+    }
+    .pick-t td{display:table-cell;vertical-align:top;padding:16px 20px;font-size:14px}
+    .pick-t td + td{margin:0}
+    .pick-t td::before{content:none}
+    .week{padding:30px 24px 28px}
+    .week-days li{width:42px;height:42px;font-size:15px}
+  }
+  .salon-photo{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;display:block; filter:saturate(.92) contrast(1.02);}
+  .salon-embed{margin-top:16px;border:1px solid var(--cream-deep);background:var(--cream-warm); line-height:0;}
+  .salon-embed iframe{width:100%;height:180px;border:0;display:block}
+  @media (min-width:768px){
+    .salon-embed iframe{height:220px}
+  }
+
+/* ---------- SHOWCASE（施術の写真）2026-10-26に復帰 ----------
+   CSSは2026-10-05の未使用CSS削除で消していたぶん。 */
+  .showcase{background:var(--cream)}
+  .showcase .head{text-align:center;margin-bottom:42px}
+  .showcase .head h2{text-wrap:wrap}  /* 既存の .head h2 の balance を打ち消す（CLAUDE.md） */
+  .showcase h2{font-family:var(--serif-jp);font-weight:500; font-size:clamp(24px,6.2vw,30px);color:var(--green);letter-spacing:.1em;line-height:1.6; margin:0 0 18px;}
+  .showcase .lead{font-size:14px;line-height:2.05;color:var(--ink);letter-spacing:.04em; max-width:32ch;margin:0 auto;opacity:.92;}
+  .showcase-grid{display:flex;flex-direction:column;gap:14px}
+  .shot{position:relative;overflow:hidden;border:1px solid var(--cream-deep);background:#1e281f;margin:0;line-height:0}
+  .shot img{width:100%;height:auto;display:block;object-fit:cover;filter:saturate(.97) contrast(1.03)}
+  .shot.wide img{aspect-ratio:16/10}
+  .shot.tall img{aspect-ratio:3/4}
+  .shot-row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  .shot.tall.reveal{transition-delay:.1s}
+  .shot-row .shot.tall.reveal:last-child{transition-delay:.22s}
+  .shot::after{content:"";position:absolute;inset:0;pointer-events:none; background:linear-gradient(180deg, rgba(30,40,31,.04) 0%, rgba(30,40,31,0) 38%, rgba(24,33,25,.62) 100%);}
+  .shot .frame{position:absolute;inset:8px;border:1px solid rgba(245,240,232,.26);z-index:2;pointer-events:none}
+  .shot .tag{position:absolute;left:16px;bottom:14px;z-index:3;right:16px; font-family:var(--serif-en);font-style:italic;font-size:12.5px;letter-spacing:.12em; color:var(--cream);text-shadow:0 1px 8px rgba(16,22,16,.7);white-space:nowrap;}
+  .shot.tall .tag{font-size:11px;left:13px;right:13px;bottom:12px;letter-spacing:.08em}
+</style>
+<link rel="canonical" href="https://calme-salon.jp/" />
+<meta property="og:url" content="https://calme-salon.jp/" />
+<link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+<link rel="icon" href="/favicon.ico" sizes="32x32" />
+<link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+<link rel="manifest" href="/manifest.json" />
+<link rel="alternate" type="application/rss+xml" title="Calme コラム" href="/feed.xml" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="Calme(カルム)" />
+<meta property="og:title" content="船橋・千葉・成田のリンパマッサージ｜男性セラピスト・女性専用の個室サロン｜Calme" />
+<meta property="og:description" content="船橋・千葉・成田の女性専用リンパマッサージサロンCalme(カルム)。男性セラピストがディープティシューの深く安定した圧で、ただ身を委ねてほどける時間へ。完全個室・完全予約制。初回20%OFF、まずはLINEで空き確認から。" />
+<meta property="og:image" content="https://calme-salon.jp/img/treat-back-bright.jpg" />
+<meta name="twitter:card" content="summary_large_image" />
+<script type="application/ld+json">{"@context":"https://schema.org","@type":["HealthAndBeautyBusiness","DaySpa"],"name":"Calme(カルム)","alternateName":"成田の女性専用リンパマッサージサロン カルム","description":"船橋・千葉・成田エリアの女性専用リンパトリートメントサロンCalme。男性セラピストの深く安定した圧のアロマオイルトリートメント。むくみ・冷え・疲れが気になる女性のための完全個室プライベートサロン。LINE登録で初回20%OFF。","image":"https://calme-salon.jp/img/treat-back-bright.jpg","url":"https://calme-salon.jp/","email":"calme.privatesalon@gmail.com","priceRange":"¥11,000〜¥20,000","currenciesAccepted":"JPY","paymentAccepted":"現金, クレジットカード","address":{"@type":"PostalAddress","streetAddress":"中央区富士見2丁目15-1 ワラビビル","addressLocality":"千葉市","addressRegion":"千葉県","addressCountry":"JP"},"areaServed":[{"@type":"City","name":"船橋市"},{"@type":"City","name":"市川市"},{"@type":"City","name":"習志野市"},{"@type":"City","name":"千葉市"},{"@type":"City","name":"成田市"},{"@type":"City","name":"富里市"},{"@type":"City","name":"佐倉市"}],"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday"],"opens":"10:00","closes":"21:00"}],"sameAs":["https://lin.ee/tiAJn22"],"makesOffer":[{"@type":"Offer","name":"アロマトリートメント 60分","price":"11000","priceCurrency":"JPY"},{"@type":"Offer","name":"アロマトリートメント 90分","price":"15000","priceCurrency":"JPY"},{"@type":"Offer","name":"アロマトリートメント 120分","price":"20000","priceCurrency":"JPY"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "Calme(カルム)", "alternateName": "Calme", "url": "https://calme-salon.jp/", "logo": "https://calme-salon.jp/apple-touch-icon.png", "email": "calme.privatesalon@gmail.com", "description": "千葉県の船橋・千葉・成田で施術を行う、女性専用の完全予約制プライベートサロン。", "sameAs": ["https://lin.ee/tiAJn22"]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "Calme(カルム)", "url": "https://calme-salon.jp/", "inLanguage": "ja", "publisher": {"@type": "Organization", "name": "Calme(カルム)", "url": "https://calme-salon.jp/"}}</script>
+<link rel="stylesheet" href="assets/concierge.css?v=26" />
+<style id="mobile-fix-20261204">
+/* ===== 2026-12-04 モバイル UI/UX 改善（concierge.css より後に置くこと） ===== */
+/* 1. ヒーロー：写真を上55%で切らず全面に。下の平坦な帯と、バッジを横切る写真の境目をなくす */
+@media (max-width:767px){
+  .hero{padding-bottom:calc(40px + env(safe-area-inset-bottom));min-height:88svh}
+  .hero-photo{height:100%;background-position:center 30%}
+  .hero-veil{background:linear-gradient(180deg,rgba(46,61,47,.78) 0%,rgba(46,61,47,.35) 26%,rgba(46,61,47,.55) 50%,rgba(38,51,42,.94) 74%,#26332A 100%)}
+  .hero-badges{margin-bottom:18px}
+  .hero-badges li{background:rgba(31,42,32,.35)}
+  .hero-cta .cw-cta-note{font-size:13px;color:rgba(245,240,232,.88)}
+}
+/* 2. 固定の予約バー：最終CTA・フッターに重なっていた不具合を修正（.show が .in-closing に勝っていた） */
+.stick-cta.show.in-closing{transform:translateY(120%);pointer-events:none}
+/* 高さを約94px→約72pxへ。注記は各CTAの上に既にあるので、バーはボタン1本に */
+.stick-cta .cw-cta-note-s{display:none}
+.stick-cta .btn{height:52px}
+body{padding-bottom:0}
+/* 3. 日本語の斜体をやめる（和文フォントに斜体はなく、機械的に傾くだけで読みにくい） */
+.shot .tag,.journal .head h2,a[style*="italic"]{font-style:normal !important}
+.shot .tag{font-family:var(--serif-jp)}
+/* 4. 13px未満の文字を引き上げ、薄すぎる色を濃く */
+.eyebrow,.week-lbl,.faq .head .sub{font-size:12px}
+.salon .label{font-size:12px;letter-spacing:.14em}
+.shot.tall .tag{font-size:12.5px}
+.btn-meta,.mr-first,.menu-note,.menu-incl{font-size:13px}
+.pick-t td::before{font-size:12px}
+.closing .btn-meta{font-size:13px;letter-spacing:.08em}
+footer .tag{font-size:12px;letter-spacing:.12em}
+footer .copy{font-size:12px;letter-spacing:.16em;color:rgba(245,240,232,.62)}
+/* 5. 料金下の注記：中央揃えと左揃えの混在をそろえ、リンクの44px指定で行間が開いていたのを戻す */
+.menu-incl,.menu-note{text-align:left}
+.menu-note a{display:inline;min-height:0;padding:0}
+/* 6. アクセス：早見表と下のタブで最寄り駅が二重に出ていたので、モバイルの早見表は「こんな方に」だけに */
+@media (max-width:767px){.pick-t td+td{display:none}.pick{margin-bottom:28px}}
+/* 7. 最終CTA：手順1と同じ一文を省き、要点を一画面に */
+@media (max-width:767px){.closing .wrap>p:not(.cw-cta-note){display:none}}
+</style>
+<script src="assets/concierge.js?v=33" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">本文へスキップ</a>
+<!-- ============== TOP BAR ============== -->
+<header class="topbar" id="topbar">
+  <a class="brand" href="#top"><span class="moon"></span><span>Calme</span></a>
+  <div class="topbar-actions">
+    <a class="topbar-line" href="https://lin.ee/tiAJn22" target="_blank" rel="noopener">空き確認</a>
+    <button class="navtoggle" id="navToggle" aria-label="メニューを開く" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+  <div class="scroll-progress" id="scrollProgress"></div>
+</header>
+
+<!-- ============== NAV OVERLAY ============== -->
+<nav class="navmenu" id="navMenu" aria-hidden="true" inert>
+  <ul class="navmenu-list">
+    <li><a href="/menu/"><span class="ja">料金・コース</span><span class="en">Price</span></a></li>
+    <li><a href="/therapist/"><span class="ja">セラピスト</span><span class="en">Therapist</span></a></li>
+    <li><a href="#closing"><span class="ja">ご予約の流れ</span><span class="en">Booking</span></a></li>
+    <li><a href="#access"><span class="ja">アクセス</span><span class="en">Access</span></a></li>
+    <li><a href='/faq/'><span class="ja">よくある質問</span><span class="en">FAQ</span></a></li>
+    <li><a href='/blog/'><span class="ja">コラム</span><span class="en">Blog</span></a></li>
+  </ul>
+    <div class="navmenu-note">完全予約制 · 女性専用 · 完全個室</div>
+</nav>
+
+<div class="navscrim" id="navScrim"></div>
+<button class="navmenu-close" id="navClose" type="button" aria-label="メニューを閉じる"><svg viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true" style="vertical-align:middle"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+
+<main id="main">
+<span id="top"></span>
+
+<!-- ============== SECTION 1 · HERO ============== -->
+<section class="hero">
+  <!-- 背景はCSSの .hero-photo（treat-leg-ambient.webp）＋ heroZoom でゆっくり動きます。
+       動画に戻す場合は下記コメントを外し、</body>直前の Hero 初期化スクリプトを復帰させてください。
+  <video class="hero-video" autoplay muted loop playsinline preload="none" poster="img/treat-leg-ambient.webp" aria-hidden="true" data-src="video/hero.mp4"></video> -->
+  <div class="hero-photo"></div>
+  <div class="hero-veil"></div>
+  <div class="hero-grain"></div>
+  <div class="hero-moon" aria-hidden="true"></div>
+  <div class="hero-inner">
+    <p class="hero-tag">船橋・千葉・成田　女性専用</p>
+    <h1>がんばる女性に、<br/><span class="accent">深くほどける時間を。</span></h1>
+    <p class="hero-lead">前腕を使った持続圧で、ゆっくりと深く圧を届けます。</p>
+    <ul class="hero-badges">
+      <li>完全予約制</li><li>完全個室</li><li>男性セラピスト</li>
+    </ul>
+    <div class="hero-cta">
+      <a class="btn btn-stack" href="https://lin.ee/tiAJn22" target="_blank" rel="noopener">
+        <span class="btn-main">LINEで空き確認 <span class="arrow">→</span></span>
+        <span class="btn-sub">LINE登録で初回20%OFF</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+
+
+
+<!-- ============== SECTION 2 · SHOWCASE（施術の写真）==============
+     2026-10-26：9/29の改修で外していたものを戻した。トップに施術写真が
+     1枚も無い状態だった（この3枚は他の10〜16ページでは使われている）。
+     三日月と「気持ちよさに包まれながら」は戻していない。 -->
+<section class="showcase" id="showcase">
+  <div class="wrap max-w">
+    <div class="head">
+      <div class="eyebrow"><span>The Treatment</span></div>
+      <h2>確かな手が、<br/>深部へ届く。</h2>
+      <p class="lead">むくみや重さが気になる方へ。脚から全身まで、深部へ届く持続圧で。</p>
+    </div>
+
+    <div class="showcase-grid">
+      <figure class="shot wide reveal">
+        <img src="img/real-back-neck.webp" alt="女性の背中の深部リンパを両手で捉える男性セラピストの手元" loading="lazy" style="object-position:center 45%" width="788" height="1400" srcset="img/m/real-back-neck.webp 750w, img/real-back-neck.webp 788w" sizes="(max-width:767px) 100vw, 680px" />
+        <span class="frame"></span>
+        <figcaption class="tag">Deep Lymph · 深部リンパ</figcaption>
+      </figure>
+      <div class="shot-row">
+        <figure class="shot tall reveal">
+          <img src="img/real-neck-shoulder.webp" alt="首・肩の深部へ持続圧をかける施術の手元" loading="lazy" style="object-position:center 66%" width="786" height="1400" srcset="img/m/real-neck-shoulder-480.webp 480w, img/m/real-neck-shoulder.webp 750w, img/real-neck-shoulder.webp 786w" sizes="(max-width:767px) 42vw, 240px" />
+          <span class="frame"></span>
+          <figcaption class="tag">Pressure · 持続圧</figcaption>
+        </figure>
+        <figure class="shot tall reveal">
+          <img src="img/treat-calf-oil.webp" alt="アロマオイルを用いた脚・ふくらはぎのトリートメント" loading="lazy" width="1169" height="2067" srcset="img/m/treat-calf-oil-480.webp 480w, img/m/treat-calf-oil.webp 750w, img/treat-calf-oil.webp 1169w" sizes="(max-width:767px) 42vw, 240px" />
+          <span class="frame"></span>
+          <figcaption class="tag">Aroma Oil · アロマ</figcaption>
+        </figure>
+      </div>
+    </div>
+
+    <p class="reveal" style="margin-top:22px;text-align:center"><a href="/therapist/" style="display:inline-block;padding:12px 0;min-height:44px;line-height:20px;font-family:var(--serif-en);font-style:italic;font-size:13px;letter-spacing:.08em;color:var(--gold-ink);text-decoration:underline;text-underline-offset:4px">担当セラピストのご紹介 →</a></p>
+  </div>
+</section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- ============== SECTION 3 · MENU（料金）============== -->
+<section class="menu" id="menu">
+  <div class="wrap max-w">
+    <div class="menu-hero reveal" aria-hidden="true"></div>
+
+    <div class="head">
+      <div class="eyebrow"><span>Menu &amp; Price</span></div>
+      <h2>コースと料金</h2>
+      <p class="sub">表示は通常価格(税込)です。</p>
+    </div>
+
+    <!-- Aroma Treatment -->
+    <div class="menu-block">
+      
+      <div class="menu-rows">
+<article class="menu-row">
+  <div class="mr-l">
+    <h3>60分<span class="menu-where">成田サロンのみ</span></h3>
+    <p>その日の疲れに。</p>
+  </div>
+  <div class="mr-r">
+    <span class="mr-price">¥11,000</span>
+    <span class="mr-first">初回20%OFF <b>¥8,800</b></span>
+  </div>
+</article>
+
+<article class="menu-row">
+  <div class="mr-l">
+    <h3>90分<span class="menu-where">全サロン</span></h3>
+    <p>全身＋気になる部位に。</p>
+  </div>
+  <div class="mr-r">
+    <span class="mr-price">¥15,000</span>
+    <span class="mr-first">初回20%OFF <b>¥12,000</b></span>
+  </div>
+</article>
+
+<article class="menu-row is-featured">
+  <div class="mr-l">
+    <h3>120分<span class="menu-where">全サロン</span></h3>
+    <p>たっぷり時間をかけたい方に。</p>
+  </div>
+  <div class="mr-r">
+    <span class="mr-price">¥20,000</span>
+    <span class="mr-first">初回20%OFF <b>¥16,000</b></span>
+  </div>
+</article>
+
+<p class="menu-incl">全メニュー共通：全身オイルトリートメント＋デコルテ＋ヘッドマッサージ</p>
+</div>
+
+      <p class="menu-note">※ 体験プランは初回のみ(LINE登録で自動適用)。迷ったら<a href='/blog/course-erabikata' style='color:var(--gold-ink);text-decoration:underline'>コースの選び方</a>をご覧ください。LINEで「おまかせ」の一言でも、こちらからご提案します。</p>
+      <p class="reveal" style="margin-top:26px;text-align:center"><a href='/blog/sejutsu-photo-guide' style='display:inline-block;padding:12px 0;min-height:44px;line-height:20px;font-family:var(--serif-en);font-style:italic;font-size:13px;letter-spacing:.08em;color:var(--gold-ink);text-decoration:underline;text-underline-offset:4px'>実際の施術を、写真で見る →</a></p>
+                </div>
+
+  </div>
+</section>
+
+<!-- ============== SECTION 5 · FAQ ============== -->
+<section class="faq" id="faq">
+  <div class="wrap max-w">
+    <div class="head">
+      <h2>Questions</h2>
+      <div class="sub">よくあるご質問</div>
+    </div>
+    <div class="faq-item reveal">
+      <button class="faq-q" type="button" aria-expanded="false">
+        <span class="qmark">Q.</span>
+        <span>男性セラピストでも安心して受けられますか？</span>
+        <span class="toggle" aria-hidden="true"></span>
+      </button>
+      <div class="faq-a">
+        <div class="faq-a-inner"><span class="amark">A.</span>女性専用・完全個室・完全予約制です。施術前に丁寧なカウンセリングを行い、タオルワーク(肌の露出を最小限にするかけ方)を徹底しています。不安なことは何でもお聞きください。</div>
+      </div>
+    </div>
+    <div class="faq-item reveal">
+      <button class="faq-q" type="button" aria-expanded="false">
+        <span class="qmark">Q.</span>
+        <span>服装やタオルはどうなっていますか？</span>
+        <span class="toggle" aria-hidden="true"></span>
+      </button>
+      <div class="faq-a">
+        <div class="faq-a-inner"><span class="amark">A.</span>お着替え(施術着)をご用意しています。施術中は大きなタオルで身体を覆い、施術する部分だけをそのつど開けていく形です。触れてほしくない部位があれば、事前に遠慮なくお申し付けください。</div>
+      </div>
+    </div>
+    <div class="faq-item reveal">
+      <button class="faq-q" type="button" aria-expanded="false">
+        <span class="qmark">Q.</span>
+        <span>勧誘やセールスはありませんか？</span>
+        <span class="toggle" aria-hidden="true"></span>
+      </button>
+      <div class="faq-a">
+        <div class="faq-a-inner"><span class="amark">A.</span>回数券や商品の販売・勧誘は一切行っていません。施術後はゆっくりお支度いただくだけです。</div>
+      </div>
+    </div>
+    <div class="faq-foot">
+      <a href="/faq/" style="font-family:var(--serif-en);font-style:italic;font-size:13px;letter-spacing:.08em;color:var(--gold-ink);text-decoration:underline;text-underline-offset:4px">よくある質問を一覧で見る →</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============== SECTION 6 · ACCESS ============== -->
+<section class="access" id="access">
+  <div class="wrap max-w">
+    <div class="head">
+      <div class="eyebrow"><span>Access</span></div>
+      <h2>完全個室のプライベートサロン</h2>
+    </div>
+
+    <div class="pick reveal">
+      <h3 class="pick-h">初めての方へ：拠点選びの目安</h3>
+      <table class="pick-t">
+        <thead>
+          <tr><th scope="col">拠点</th><th scope="col">こんな方に</th><th scope="col">最寄り・備考</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row">船橋</th>
+            <td data-l="こんな方に">船橋・市川・津田沼エリアの方に</td>
+            <td data-l="最寄り"><span class="nb">JR船橋駅 南口 徒歩6分</span>／<span class="nb">京成船橋駅 徒歩4分</span><span class="nb">(90分・120分)</span></td>
+          </tr>
+          <tr>
+            <th scope="row">千葉</th>
+            <td data-l="こんな方に">千葉市周辺・仕事帰りに</td>
+            <td data-l="最寄り"><span class="nb">JR千葉駅 東口 徒歩9分</span>／<span class="nb">京成千葉駅 徒歩7分</span>／<span class="nb">京成千葉中央駅 西口 徒歩4分</span><span class="nb">(90分・120分)</span></td>
+          </tr>
+          <tr>
+            <th scope="row">成田</th>
+            <td data-l="こんな方に">成田市内・富里市・お車の方も</td>
+            <td data-l="最寄り"><span class="nb">JR成田駅 東口 徒歩10分</span>／<span class="nb">京成成田駅 東口 徒歩8分</span>／<span class="nb">イオンタウン成田富里店</span> <span class="nb">徒歩1分</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="salon-tabs" role="tablist" aria-label="サロンを選ぶ"><button type="button" role="tab" id="salonTab0" aria-controls="salonPanel0" aria-selected="true" tabindex="0">船橋</button><button type="button" role="tab" id="salonTab1" aria-controls="salonPanel1" aria-selected="false" tabindex="-1">千葉</button><button type="button" role="tab" id="salonTab2" aria-controls="salonPanel2" aria-selected="false" tabindex="-1">成田</button></div>
+    <div class="salons">
+      <article class="salon reveal" id="salonPanel0" role="tabpanel" aria-labelledby="salonTab0">
+        <img class="salon-photo" src="img/salon-funabashi.webp" alt="船橋サロンの施術ルーム" loading="lazy" width="899" height="527" srcset="img/m/salon-funabashi.webp 750w, img/salon-funabashi.webp 899w" sizes="(max-width:767px) 100vw, 680px" />
+        <div class="salon-body">
+          <div class="label">Salon 01 · 船橋(プライベートサロン)</div>
+          <h3>船橋サロン</h3>
+          <div class="info">
+            <span class="station"><span class="nb">JR船橋駅 南口 徒歩6分</span>／<span class="nb">京成船橋駅 徒歩4分</span></span>
+            <span class="addr"><a class="addr-map" href="https://www.google.com/maps/search/?api=1&query=%E5%8D%83%E8%91%89%E7%9C%8C%E8%88%B9%E6%A9%8B%E5%B8%82%E6%9C%AC%E7%94%BA4-38-22" target="_blank" rel="noopener" aria-label="船橋サロンの住所を地図で開く">千葉県船橋市本町4-38-22</a><br/>完全個室・約26㎡のゆとりある空間。<br/>詳細はご予約確定後にご案内します。</span>
+          </div>
+            <div class="salon-embed"><iframe title="船橋サロンの地図" src="https://www.google.com/maps/embed?origin=mfe&pb=!1m2!2m1!1z5Y2D6JGJ55yM6Ii55qmL5biC5pys55S6NC0zOC0yMg" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe></div>
+          <a class="salon-map" href="https://www.google.com/maps/search/?api=1&query=%E5%8D%83%E8%91%89%E7%9C%8C%E8%88%B9%E6%A9%8B%E5%B8%82%E6%9C%AC%E7%94%BA4-38-22" target="_blank" rel="noopener" aria-label="船橋サロンの住所を地図で見る"><span class="pin" aria-hidden="true"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-6.5-6-6.5-11a6.5 6.5 0 0 1 13 0c0 5-6.5 11-6.5 11z"/><path d="M10 10a2 2 0 1 0 4 0a2 2 0 1 0-4 0"/></svg></span>地図・ルートを見る <span class="arrow" aria-hidden="true">→</span></a>
+          <a class="salon-more" href="/funabashi/">船橋サロンのご案内 <span class="arrow" aria-hidden="true">→</span></a>
+        </div>
+      </article>
+      <article class="salon reveal" id="salonPanel1" role="tabpanel" aria-labelledby="salonTab1" hidden>
+        <img class="salon-photo" src="img/salon-chiba.webp" alt="千葉サロンの施術ルーム" loading="lazy" width="899" height="599" srcset="img/m/salon-chiba.webp 750w, img/salon-chiba.webp 899w" sizes="(max-width:767px) 100vw, 680px" />
+        <div class="salon-body">
+          <div class="label">Salon 02 · 千葉(プライベートサロン)</div>
+          <h3>千葉サロン</h3>
+          <div class="info">
+            <span class="station"><span class="nb">JR千葉駅 東口 徒歩9分</span>／<span class="nb">京成千葉駅 徒歩7分</span>／<span class="nb">京成千葉中央駅 西口 徒歩4分</span></span>
+            <span class="addr"><a class="addr-map" href="https://www.google.com/maps/search/?api=1&query=%E5%8D%83%E8%91%89%E7%9C%8C%E5%8D%83%E8%91%89%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%AF%8C%E5%A3%AB%E8%A6%8B2-15-1%20%E3%83%AF%E3%83%A9%E3%83%93%E3%83%93%E3%83%AB" target="_blank" rel="noopener" aria-label="千葉サロンの住所を地図で開く">千葉県千葉市中央区富士見2丁目15-1 ワラビビル</a><br/>お部屋番号は、ご予約確定後にLINEでご案内します。<br/>JR千葉駅・京成千葉駅・京成千葉中央駅の3駅からお越しいただけます。エレベーター完備。<br/>お車の方は徒歩1分圏内をはじめ周辺にコインパーキング多数。</span>
+          </div>
+            <div class="salon-embed"><iframe title="千葉サロンの地図" src="https://www.google.com/maps/embed?origin=mfe&pb=!1m2!2m1!1z5Y2D6JGJ55yM5Y2D6JGJ5biC5Lit5aSu5Yy65a-M5aOr6KaLMi0xNS0xIOODr-ODqeODk-ODk-ODqw" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe></div>
+          <a class="salon-map" href="https://www.google.com/maps/search/?api=1&query=%E5%8D%83%E8%91%89%E7%9C%8C%E5%8D%83%E8%91%89%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%AF%8C%E5%A3%AB%E8%A6%8B2-15-1%20%E3%83%AF%E3%83%A9%E3%83%93%E3%83%93%E3%83%AB" target="_blank" rel="noopener" aria-label="千葉サロンの住所を地図で見る"><span class="pin" aria-hidden="true"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-6.5-6-6.5-11a6.5 6.5 0 0 1 13 0c0 5-6.5 11-6.5 11z"/><path d="M10 10a2 2 0 1 0 4 0a2 2 0 1 0-4 0"/></svg></span>地図・ルートを見る <span class="arrow" aria-hidden="true">→</span></a>
+          <a class="salon-more" href="/chiba/">千葉サロンのご案内 <span class="arrow" aria-hidden="true">→</span></a>
+        </div>
+      </article>
+      <article class="salon reveal" id="salonPanel2" role="tabpanel" aria-labelledby="salonTab2" hidden>
+        <img class="salon-photo" src="img/salon-01.webp" alt="成田サロンの施術ルーム" loading="lazy" width="800" height="600" srcset="img/m/salon-01.webp 750w, img/salon-01.webp 800w" sizes="(max-width:767px) 100vw, 680px" />
+        <div class="salon-body">
+          <div class="label">Salon 03 · 成田(プライベートサロン)</div>
+          <h3>成田サロン</h3>
+          <div class="info">
+            <span class="station"><span class="nb">JR成田駅 東口 徒歩10分</span>／<span class="nb">京成成田駅 東口 徒歩8分</span>／<span class="nb">イオンタウン成田富里店 徒歩1分</span></span>
+            <span class="addr"><a class="addr-map" href="https://www.google.com/maps/search/?api=1&query=%E5%8D%83%E8%91%89%E7%9C%8C%E6%88%90%E7%94%B0%E5%B8%82%E8%8A%B1%E5%B4%8E%E7%94%BA146-8" target="_blank" rel="noopener" aria-label="成田サロンの住所を地図で開く">〒286-0033 千葉県成田市花崎町146-8 成田フラッツ</a><br/>部屋番号はご予約確定後にご案内します。</span>
+          </div>
+            <div class="salon-embed"><iframe title="成田サロンの地図" src="https://www.google.com/maps/embed?origin=mfe&pb=!1m2!2m1!1z5Y2D6JGJ55yM5oiQ55Sw5biC6Iqx5bSO55S6MTQ2LTg" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe></div>
+          <a class="salon-map" href="https://www.google.com/maps/search/?api=1&query=%E5%8D%83%E8%91%89%E7%9C%8C%E6%88%90%E7%94%B0%E5%B8%82%E8%8A%B1%E5%B4%8E%E7%94%BA146-8" target="_blank" rel="noopener" aria-label="成田サロンの住所を地図で見る"><span class="pin" aria-hidden="true"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-6.5-6-6.5-11a6.5 6.5 0 0 1 13 0c0 5-6.5 11-6.5 11z"/><path d="M10 10a2 2 0 1 0 4 0a2 2 0 1 0-4 0"/></svg></span>地図・ルートを見る <span class="arrow" aria-hidden="true">→</span></a>
+          <a class="salon-more" href="/narita/">成田サロンのご案内 <span class="arrow" aria-hidden="true">→</span></a>
+        </div>
+      </article>
+    </div>
+
+    <div class="week reveal">
+      <div class="week-lbl">Open Days</div>
+      <ul class="week-days">
+        <li class="on">月<span class="sr">(営業日)</span></li>
+        <li class="on">火<span class="sr">(営業日)</span></li>
+        <li>水</li><li>木</li><li>金</li><li>土</li><li>日</li>
+      </ul>
+      <p class="week-main">月・火を中心に、週2日</p>
+      <p class="week-time">10:00〜21:00</p>
+      <p class="week-note">月ごとの営業日と空き状況は、LINEでご案内しています。</p>
+      <a class="week-line" href="https://lin.ee/tiAJn22" target="_blank" rel="noopener">LINEで営業日を確認する<span class="arrow" aria-hidden="true">→</span></a>
+    </div>
+    <p class="access-note">船橋・千葉・成田のサロンは、いずれも完全個室のプライベート空間です。お部屋の詳細や入館方法は、ご予約確定時にLINEでご案内いたします。</p>
+
+    <p class="hours-note">Calmeは週2日だけの完全予約制サロンです。一人ひとりに最高の状態で向き合うため、営業日を限定しています。</p>
+  </div>
+</section>
+
+<!-- ============== JOURNAL · コラム ============== -->
+<section class="journal">
+  <div class="wrap max-w">
+    <div class="head">
+      <h2>からだと気持ちの読みもの</h2>
+    </div>
+    <ul class="journal-list">
+      <li><a href='/blog/kangoshi-massage'>夜勤明けの身体は、眠っても戻りきらない</a></li>
+      <li><a href='/blog/dare-nimo-ienai-tsukare'>誰にも言えないほど疲れた日に</a></li>
+      <li><a href='/blog/heijitsu-getsukayasumi'>平日がお休みの方こそ、静かな時間に</a></li>
+    </ul>
+    <p class="journal-more reveal"><a href="/blog/">読みもの一覧を見る →</a></p>
+  </div>
+</section>
+
+<!-- ============== 最終CTA（ご予約・ご相談の導線）==============
+     2026-10-27：独立していた #gift をやめ、予約の流れ・LINEでできること・
+     QRコードをここに寄せた。ページ末尾でまとめて受ける形にしている。 -->
+<section class="closing" id="closing">
+  <div class="wrap">
+    <div class="closing-mark"></div>
+    <h2>ご予約・事前のご相談は、<br/><em>LINE</em>より承っております。</h2>
+    <p>まずは「空いてますか？」の一言から。</p>
+    <div class="closing-box reveal">
+      <ol class="flow">
+        <li><span class="flow-n">1</span>友だち追加して「◯日は空いていますか」</li>
+        <li><span class="flow-n">2</span>空き状況をご返信します</li>
+        <li><span class="flow-n">3</span>当日は手ぶらで(お着替えあり)</li>
+      </ol>
+      <p class="closing-welcome">ご質問だけのご連絡も歓迎です。</p>
+    </div>
+    <a class="btn" href="https://lin.ee/tiAJn22" target="_blank" rel="noopener" style="font-size: 15px">
+      LINEで空き確認 <span class="arrow">→</span>
+    </a>
+    <div class="btn-meta">LINE登録で初回20%OFF(自動適用)</div>
+    <div class="qr-desktop">
+      <img src="img/line-qr.svg" alt="CalmeのLINE友だち追加QRコード" width="104" height="104" loading="lazy" />
+      <div class="qr-cap">PC・タブレットの方は、<br>スマホのカメラで読み取り<span>または LINE で <b>@173ghmhd</b> を検索</span></div>
+    </div>
+    <div class="fineprint">完全予約制 · 女性専用 · 完全個室<br/>週2日・個人で運営しているため、<br/>ご希望日はお早めに</div>
+  </div>
+</section>
+
+<!-- ============== FOOTER ============== -->
+</main>
+
+<footer>
+  <div class="brand"><span class="moon"></span><span>Calme</span></div>
+  <div class="tag">女性専用リンパマッサージ プライベートサロン</div>
+  <nav class="footer-links">
+    <a href='/blog/'>ブログ・コラム</a>
+    <a href='/faq/'>よくある質問</a>
+    <a href='/legal/privacy'>プライバシーポリシー</a>
+    <a href='/legal/tokushoho'>特定商取引法に基づく表記</a>
+  </nav>
+  <div class="copy">© 2026 Calme. All rights reserved.</div>
+</footer>
+
+<!-- ============== STICKY CTA ============== -->
+<div class="stick-cta stickbar" id="stickCta">
+  <a class="btn btn-stack" href="https://lin.ee/tiAJn22" target="_blank" rel="noopener">
+    <span class="btn-main">LINEで空き確認 <span class="arrow">→</span></span>
+    <span class="btn-sub">LINE登録で初回20%OFF</span>
+  </a>
+</div>
+
+<script>
+  // Hero: 全デバイスでブランド静止画（動きは .hero-photo の heroZoom 22s でゆっくり演出）
+  // ※動画素材は video/hero.mp4 に残置。戻す場合は上部の <video> コメントを外し、
+  //   ここに「モバイルのみ動画を読み込む」処理を復帰させてください。
+
+  // FAQ accordion
+  document.querySelectorAll('.faq-item').forEach(item => {
+    const q = item.querySelector('.faq-q');
+    const a = item.querySelector('.faq-a');
+    q.addEventListener('click', () => {
+      const open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+      if (open) {
+        a.style.maxHeight = a.scrollHeight + 'px';
+      } else {
+        a.style.maxHeight = '0px';
+      }
+    });
+  });
+
+  // Topbar solid + sticky CTA visibility + scroll progress
+  const topbar = document.getElementById('topbar');
+  const stick = document.getElementById('stickCta');
+  const closing = document.getElementById('closing');
+  const hero = document.querySelector('.hero');
+  const progress = document.getElementById('scrollProgress');
+
+  function onScroll(){
+    const y = window.scrollY;
+    topbar.classList.toggle('solid', y > 60);
+
+    // scroll progress
+    const docH = document.documentElement.scrollHeight - window.innerHeight;
+    const pct = docH > 0 ? Math.min(100, (y / docH) * 100) : 0;
+    progress.style.setProperty('--prog', pct + '%');
+
+    // show sticky CTA after hero
+    const heroBottom = hero.offsetTop + hero.offsetHeight - 200;
+    const showThreshold = y > heroBottom;
+
+    // hide when closing in view (avoid duplicate CTA)
+    const closingTop = closing.getBoundingClientRect().top;
+    const inClosing = closingTop < window.innerHeight - 80;
+
+    if (showThreshold && !inClosing) {
+      stick.classList.add('show');
+      stick.classList.remove('in-closing');
+    } else if (inClosing) {
+      stick.classList.add('in-closing');
+    } else {
+      stick.classList.remove('show','in-closing');
+    }
+  }
+  window.addEventListener('scroll', onScroll, {passive:true});
+  try { onScroll(); } catch (err) { /* keep nav wiring below alive even if scroll calc fails */ }
+
+  // Jump-nav overlay
+  const navToggle = document.getElementById('navToggle');
+  const navMenu = document.getElementById('navMenu');
+  const navScrim = document.getElementById('navScrim');
+  const navClose = document.getElementById('navClose');
+
+  function setNav(open){
+    navToggle.classList.toggle('open', open);
+    navMenu.classList.toggle('open', open);
+    navScrim.classList.toggle('open', open);
+    if (navClose) navClose.classList.toggle('open', open);
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navMenu.setAttribute('aria-hidden', open ? 'false' : 'true');
+    navMenu.inert = !open; // 閉じている間はTabで入れないようにする（2026-11-09）
+    navToggle.setAttribute('aria-label', open ? 'メニューを閉じる' : 'メニューを開く');
+    document.body.style.overflow = open ? 'hidden' : '';
+    if (open && navClose) { navClose.focus(); }
+    else { navToggle.focus(); }
+  }
+  navToggle.addEventListener('click', () => setNav(!navMenu.classList.contains('open')));
+  navScrim.addEventListener('click', () => setNav(false));
+  if (navClose) navClose.addEventListener('click', () => setNav(false));
+  navMenu.querySelectorAll('a').forEach(a => {
+    a.addEventListener('click', () => setNav(false));
+  });
+  window.addEventListener('keydown', e => { if(e.key === 'Escape' && navMenu.classList.contains('open')) setNav(false); });
+
+  // Reveal on scroll（IOが動かない環境でも必ず表示されるフェイルセーフ付き）
+  const reveals = Array.from(document.querySelectorAll('.reveal'));
+  function sweepReveals(){
+    reveals.forEach(el => {
+      if (el.classList.contains('in')) return;
+      const r = el.getBoundingClientRect();
+      if (r.top < window.innerHeight - 40 && r.bottom > 0) el.classList.add('in');
+    });
+  }
+  if ('IntersectionObserver' in window) {
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach(e => {
+        if (e.isIntersecting) {
+          e.target.classList.add('in');
+          io.unobserve(e.target);
+        }
+      });
+    }, {threshold:.12, rootMargin:'0px 0px -40px 0px'});
+    reveals.forEach(el => io.observe(el));
+  }
+  // 保険: スクロール・読込直後・表示復帰時に座標判定でも表示する
+  window.addEventListener('scroll', sweepReveals, {passive:true});
+  document.addEventListener('visibilitychange', sweepReveals);
+  setTimeout(sweepReveals, 600);
+  setTimeout(sweepReveals, 2000);
+
+  // 施術のループ映像：画面内に半分入ってから初めて読み込む。外れたら止める。
+  // 該当要素が無ければ何もしない（動画を置くまではこの分岐で終わる）。
+  (function lazyClip(){
+    const vids = document.querySelectorAll('.clip video[data-src]');
+    if (!vids.length || !('IntersectionObserver' in window)) return;
+    const still = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach(e => {
+        const v = e.target;
+        if (!e.isIntersecting) { if (!v.paused) v.pause(); return; }
+        if (!v.dataset.loaded) {
+          v.dataset.loaded = '1';
+          JSON.parse(v.dataset.src).forEach(s => {
+            const el = document.createElement('source');
+            el.src = s.src; el.type = s.type; v.appendChild(el);
+          });
+          v.load();
+        }
+        // 動きを抑える設定の方にはポスター画像のまま見ていただく
+        if (!still) v.play().catch(() => {});
+      });
+    }, {threshold:.5});
+    vids.forEach(v => io.observe(v));
+  })();
+</script>
+
+<script>
+  // LINE CTA click tracking (2026-07-02)
+  // 読み込み時点のリンクに個別に付けていたため、concierge.js が後から差し込む
+  // メニュー内のLINEボタンが計測から漏れていた。document への委譲に変えた（2026-10-01）
+  document.addEventListener('click', function(e){
+    var a = e.target && e.target.closest ? e.target.closest('a[href*="lin.ee"], a[href*="line.me"]') : null;
+    if (!a) return;
+    var pos = a.closest('.hero') ? 'hero'
+      : a.closest('#stickCta') ? 'sticky'
+      : a.closest('.topbar') ? 'topbar'
+      : a.closest('.navmenu') ? 'navmenu'
+      : (a.closest('[id]') ? a.closest('[id]').id : 'page');
+    if (typeof gtag === 'function') gtag('event', 'line_cta_click', {cta_position: pos, section: (a.closest('section[id]') ? a.closest('section[id]').id : 'none')});
+  }, true);
+
+  // 地図・ルートのクリック計測（2026-11-09）。来店を考えている人の行動で、
+  // これまで計測していなかった。salon は船橋・千葉・成田の判別用（/funabashi/ などの末尾）。
+  document.addEventListener('click', function(e){
+    var a = e.target && e.target.closest ? e.target.closest('a[href*="google.com/maps/search"]') : null;
+    if (!a) return;
+    var card = a.closest('.salon');
+    var more = card ? card.querySelector('a.salon-more') : null;
+    var salon = more ? more.getAttribute('href').replace(/\//g, '') : 'unknown';
+    var link = a.classList.contains('addr-map') ? 'address' : 'route';
+    if (typeof gtag === 'function') gtag('event', 'map_click', {salon: salon, link_type: link});
+  }, true);
+</script>
+
+<script>
+  // サロン一覧の自動スライド（モバイルのみ／触れたら停止＝自分のペース優先）
+  (function(){
+    function autoSlide(el, ms){
+      if(!el) return;
+      var idx=0, timer=null, stopped=false;
+      function scrollable(){ return el.scrollWidth > el.clientWidth + 8; }
+      function step(){
+        if(stopped || document.hidden || !scrollable()) return;
+        var kids=Array.prototype.slice.call(el.children).filter(function(c){return c.offsetWidth>0;});
+        if(!kids.length) return;
+        idx=(idx+1)%kids.length;
+        var k=kids[idx];
+        el.scrollTo({left:k.offsetLeft - (el.clientWidth - k.offsetWidth)/2, behavior:'smooth'});
+      }
+      ['touchstart','pointerdown','wheel'].forEach(function(ev){
+        el.addEventListener(ev,function(){ stopped=true; clearInterval(timer); },{passive:true});
+      });
+      timer=setInterval(step, ms);
+    }
+    /* サロンのタブ。左右キーとHome/Endでも動かせるようにする。 */
+    (function(){
+      var tabs = Array.prototype.slice.call(document.querySelectorAll('.salon-tabs [role="tab"]'));
+      if(!tabs.length) return;
+      function select(i, focus){
+        tabs.forEach(function(t, j){
+          var on = i === j;
+          t.setAttribute('aria-selected', on ? 'true' : 'false');
+          t.tabIndex = on ? 0 : -1;
+          var panel = document.getElementById(t.getAttribute('aria-controls'));
+          if(panel){ panel.hidden = !on; }
+        });
+        if(focus) tabs[i].focus();
+      }
+      tabs.forEach(function(t, i){
+        t.addEventListener('click', function(){ select(i, false); });
+        t.addEventListener('keydown', function(e){
+          var k = e.key, n = tabs.length;
+          if(k === 'ArrowRight' || k === 'ArrowDown'){ e.preventDefault(); select((i+1)%n, true); }
+          else if(k === 'ArrowLeft' || k === 'ArrowUp'){ e.preventDefault(); select((i-1+n)%n, true); }
+          else if(k === 'Home'){ e.preventDefault(); select(0, true); }
+          else if(k === 'End'){ e.preventDefault(); select(n-1, true); }
+        });
+      });
+    })();
+
+  })();
+</script>
+
+</body>
+</html>
