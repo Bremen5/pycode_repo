@@ -1,0 +1,156 @@
+:root{--gold-ink:#725B31;--gold-lift:#D1BC94;--on-gold:#1F2A20;--green:#3D4F3E;--green-deep:#2E3D2F;--green-soft:#4F6450;--cream:#F5F0E8;--cream-warm:#EFE7DA;--cream-deep:#E6DCC9;--gold:#B8975A;--gold-soft:#C9AD78;--ink:#2A322A;--muted:#5C6357;--line:rgba(184,151,90,.35);--serif-en:"Cormorant Garamond","Noto Serif JP",serif;--serif-jp:"Noto Serif JP","Cormorant Garamond",serif;--sans-jp:"Noto Sans JP","Hiragino Sans","Hiragino Kaku Gothic ProN",sans-serif}*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}html,body{margin:0;padding:0}html{scroll-behavior:smooth}body{font-family:var(--sans-jp);color:var(--ink);background:var(--cream);font-weight:400;line-height:1.9;letter-spacing:.05em;font-size:15px;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}h1,h2,h3,h4,h5,h6{font-family:var(--serif-jp)}@media (min-width:480px){body{font-size:16px}}img{max-width:100%;height:auto;display:block}a{color:inherit;text-decoration:none}button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}.en-up{font-family:var(--serif-en);letter-spacing:.32em;text-transform:uppercase;font-weight:400}.moon{width:14px;height:14px;display:inline-block;position:relative;flex:none;border-radius:50%}.moon::before{content:"";position:absolute;inset:0;border-radius:50%;box-shadow:inset -4px -1px 0 0 var(--gold)}.s-top{position:sticky;top:0;z-index:50;display:flex;align-items:center;justify-content:space-between;padding:14px 18px 14px 22px;background:rgba(61,79,62,.97);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);box-shadow:0 1px 0 rgba(184,151,90,.18)}.s-top .brand{font-family:var(--serif-en);font-size:22px;letter-spacing:.06em;color:var(--cream);display:flex;align-items:center;gap:8px}.s-top .brand .moon::before{box-shadow:inset -4px -1px 0 0 var(--gold)}.s-line{font-family:var(--serif-jp);font-weight:500;font-size:13px;letter-spacing:.08em;color:var(--on-gold);background:var(--gold);padding:9px 16px;border-radius:2px;box-shadow:0 6px 16px -8px rgba(184,151,90,.8);white-space:nowrap;transition:background .25s ease,transform .2s ease}.s-line:hover,.s-line:focus-visible{background:var(--gold-soft);transform:translateY(-1px)}.s-hero{background:radial-gradient(120% 90% at 50% -10%,#4a5e4b 0%,#3D4F3E 45%,#2E3D2F 100%);color:var(--cream);padding:64px 24px 56px;text-align:center;position:relative;overflow:hidden}.s-hero::before{content:"";position:absolute;top:-30%;right:-15%;width:60vw;max-width:360px;aspect-ratio:1;border-radius:50%;box-shadow:inset -30px -12px 0 -2px rgba(184,151,90,.14);pointer-events:none}.s-hero .kicker{font-family:var(--serif-en);font-size:11px;letter-spacing:.4em;text-transform:uppercase;color:var(--gold-soft);margin-bottom:18px;display:flex;align-items:center;justify-content:center;gap:14px}.s-hero .kicker::before,.s-hero .kicker::after{content:"";width:24px;height:1px;background:var(--gold-soft);opacity:.6}.s-hero h1{font-family:var(--serif-jp);font-weight:500;font-size:clamp(24px,6.2vw,34px);letter-spacing:.1em;line-height:1.5;margin:0;color:var(--cream)}.s-hero-cat{font-family:var(--serif-jp);font-weight:500;font-size:clamp(20px,5vw,26px);letter-spacing:.1em;line-height:1.5;margin:0;color:var(--cream)}.s-hero .lead{margin:18px auto 0;max-width:40ch;font-size:14px;line-height:2;letter-spacing:.05em;color:rgba(245,240,232,.8)}.s-wrap{max-width:760px;margin:0 auto;padding:56px 24px 40px}.s-back{display:inline-flex;align-items:center;gap:8px;margin-bottom:34px;font-family:var(--serif-en);font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted)}.s-back:hover{color:var(--gold)}.doc h2{font-family:var(--serif-jp);font-weight:600;font-size:18px;letter-spacing:.06em;color:var(--green);margin:40px 0 14px;padding-bottom:10px;border-bottom:1px solid var(--line)}.doc h2:first-child{margin-top:0}.doc p{margin:0 0 18px;color:var(--ink)}.doc ul,.doc ol{margin:0 0 20px;padding-left:1.3em}.doc li{margin-bottom:8px}.doc .updated{font-size:12px;letter-spacing:.1em;color:var(--muted);margin-top:8px}.doc .placeholder{color:var(--muted);font-style:italic}.spec{border-top:1px solid var(--line)}.spec-row{display:grid;grid-template-columns:1fr;gap:4px;padding:18px 2px;border-bottom:1px solid var(--line)}@media (min-width:560px){.spec-row{grid-template-columns:200px 1fr;gap:20px}}.spec-row dt{font-family:var(--serif-jp);font-weight:600;font-size:14px;color:var(--green);letter-spacing:.04em}.spec-row dd{margin:0;font-size:14.5px;line-height:1.9;color:var(--ink)}.spec-row dd .note{display:block;font-size:12px;color:var(--muted);margin-top:6px;line-height:1.7}.blog-group{margin-bottom:8px}.blog-group + .blog-group{margin-top:50px}.group-h{display:flex;flex-direction:column;gap:4px;margin:0 0 8px;padding-bottom:14px;border-bottom:1px solid var(--line)}.group-h .en{font-family:var(--serif-en);font-size:11px;letter-spacing:.34em;text-transform:uppercase;color:var(--gold)}.group-h .ja{font-family:var(--serif-jp);font-weight:600;font-size:19px;letter-spacing:.06em;color:var(--green)}.blog-grid{display:flex;flex-direction:column;gap:0}.post-card{display:block;padding:30px 0;border-bottom:1px solid var(--cream-deep);transition:transform .25s ease}.post-card:first-child{padding-top:0}.post-card .post-meta{display:flex;align-items:center;gap:12px;margin-bottom:12px;font-family:var(--serif-en);font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--gold)}.post-card .post-meta .cat{border:1px solid var(--line);padding:3px 10px;color:var(--gold)}.post-card .post-meta .date{color:var(--muted)}.post-card h2{font-family:var(--serif-jp);font-weight:500;font-size:20px;letter-spacing:.04em;line-height:1.6;color:var(--green);margin:0 0 10px;text-wrap:pretty}.post-card p{margin:0 0 14px;font-size:14px;line-height:1.95;color:var(--ink)}.post-card .more{font-family:var(--serif-en);font-style:italic;font-size:13px;letter-spacing:.06em;color:var(--gold);display:inline-flex;align-items:center;gap:6px}.post-card:hover h2{color:var(--gold)}.article{max-width:680px}.article-hero{margin:0 0 28px;height:clamp(170px,42vw,240px);overflow:hidden;border:1px solid var(--cream-deep)}.article-hero img{width:100%;height:100%;object-fit:cover}.article .post-meta{display:flex;align-items:center;gap:12px;margin-bottom:18px;font-family:var(--serif-en);font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--gold)}.article .post-meta .cat{border:1px solid var(--line);padding:3px 10px}.article .post-meta .date{color:var(--muted)}.article h1{font-family:var(--serif-jp);font-weight:600;font-size:clamp(24px,5.6vw,30px);line-height:1.55;letter-spacing:.04em;color:var(--green);margin:0 0 22px;text-wrap:pretty}.article .lead{font-size:16.5px;line-height:2.1;color:var(--ink);margin:0 0 30px;padding-left:16px;border-left:2px solid var(--gold)}.article h2{font-family:var(--serif-jp);font-weight:600;font-size:19px;letter-spacing:.05em;color:var(--green);margin:38px 0 14px;display:flex;align-items:baseline;gap:12px}.article h2 .idx{font-family:var(--serif-en);font-style:italic;font-size:15px;color:var(--gold)}.article h3{font-family:var(--serif-jp);font-weight:600;font-size:16px;color:var(--green-soft);margin:26px 0 10px}.article p{margin:0 0 18px;line-height:2.05;color:var(--ink)}.article ul{margin:0 0 22px;padding-left:1.2em}.article li{margin-bottom:10px;line-height:1.9}.article strong{color:var(--green);font-weight:600}.article p a,.article li a,.article .callout a{display:inline-block;padding:11px 0;min-height:44px;line-height:22px;color:var(--green);font-weight:500;text-decoration:underline;text-decoration-color:var(--gold);text-decoration-thickness:1px;text-underline-offset:3px;transition:color .2s ease}.article p a:hover,.article li a:hover,.article .callout a:hover{color:var(--gold)}.article .callout{background:var(--cream-warm);border:1px solid var(--cream-deep);border-left:3px solid var(--gold);padding:20px 22px;margin:0 0 26px;font-size:14px;line-height:1.95;color:var(--ink)}.article .callout strong{display:block;margin-bottom:6px;color:var(--gold);font-family:var(--serif-en);font-style:italic;letter-spacing:.04em;font-size:15px}.related{margin:50px 0 8px;border-top:1px solid var(--cream-deep);padding-top:30px}.related .related-h{font-family:var(--serif-en);font-size:12px;letter-spacing:.3em;text-transform:uppercase;color:var(--gold);margin-bottom:18px;display:flex;align-items:center;gap:12px}.related .related-h::after{content:"";flex:1;height:1px;background:var(--line)}.related a{display:flex;align-items:center;gap:16px;padding:16px 0;border-bottom:1px solid var(--cream-deep)}.related a:last-child{border-bottom:0}.related .thumb{flex:none;width:72px;height:72px;overflow:hidden;border:1px solid var(--cream-deep);background:var(--cream-warm)}.related .thumb img{width:100%;height:100%;object-fit:cover}.related .r-body{min-width:0}.related .r-cat{font-family:var(--serif-en);font-size:10px;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);display:block;margin-bottom:5px}.related .r-title{font-family:var(--serif-jp);font-weight:500;font-size:15px;line-height:1.55;color:var(--green);letter-spacing:.03em;text-wrap:pretty}.related a:hover .r-title{color:var(--gold)}.cta-block{margin:48px 0 8px;background:linear-gradient(135deg,var(--green) 0%,var(--green-deep) 100%);border:1px solid var(--gold);padding:38px 28px;text-align:center;position:relative;overflow:hidden}.cta-block::before{content:"";position:absolute;top:-40%;left:50%;transform:translateX(-50%);width:280px;height:280px;border-radius:50%;background:radial-gradient(closest-side,rgba(184,151,90,.22),transparent 70%);pointer-events:none}.cta-block .moon{width:34px;height:34px;margin:0 auto 16px;border-radius:50%;box-shadow:inset -11px -3px 0 0 var(--gold)}.cta-block h3{font-family:var(--serif-jp);font-weight:500;font-size:20px;letter-spacing:.08em;line-height:1.6;color:var(--cream);margin:0 0 10px;position:relative}.cta-block p{font-size:13.5px;line-height:1.95;color:rgba(245,240,232,.8);margin:0 auto 24px;max-width:34ch;position:relative}.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;flex-wrap:wrap;padding:17px 30px;background:linear-gradient(160deg,#D0B379 0%,var(--gold) 46%,#AE8D51 100%);color:var(--on-gold);font-family:var(--serif-jp);font-weight:600;font-size:15px;letter-spacing:.12em;border-radius:2px;box-shadow:0 18px 40px -18px rgba(184,151,90,.7),0 1px 0 rgba(255,255,255,.15) inset;transition:transform .25s ease,background .25s ease;position:relative}.btn:hover,.btn:focus-visible{background:var(--gold-soft);transform:translateY(-1px)}.btn .arrow{font-family:var(--serif-en);font-weight:400}
+.btn .price{font-family:var(--serif-jp);font-style:normal}.btn .price{font-family:var(--serif-en);font-style:italic;font-size:14px;letter-spacing:.06em;font-weight:600;color:var(--on-gold);opacity:.92}.cta-block .fine{margin-top:16px;font-size:11px;letter-spacing:.14em;color:rgba(245,240,232,.78);position:relative}.s-foot{background:var(--green-deep);color:rgba(245,240,232,.78);padding:48px 24px 40px;text-align:center}.s-foot .brand{font-family:var(--serif-en);font-size:24px;letter-spacing:.08em;color:var(--cream);margin-bottom:6px;display:flex;align-items:center;justify-content:center;gap:10px}.s-foot .brand .moon::before{box-shadow:inset -4px -1px 0 0 var(--gold-soft)}.s-foot .tag{font-family:var(--serif-jp);font-size:11px;letter-spacing:.28em;color:var(--gold-soft);margin-bottom:26px}.s-foot .links{display:flex;flex-direction:column;align-items:center;gap:14px;margin-bottom:28px}.s-foot .links a{font-size:13px;letter-spacing:.08em;color:rgba(245,240,232,.78);border-bottom:1px solid transparent;padding-bottom:2px}.s-foot .links a:hover{color:var(--gold-soft);border-color:rgba(184,151,90,.5)}.s-foot .copy{font-family:var(--serif-en);font-size:10px;letter-spacing:.32em;text-transform:uppercase;color:rgba(245,240,232,.4);padding-top:26px;border-top:1px solid rgba(184,151,90,.18);max-width:300px;margin:0 auto}.post-card{display:flex;gap:16px;align-items:flex-start;padding:18px 0}.post-card:first-child{padding-top:2px}.p-thumb{flex:none;width:88px;height:88px;overflow:hidden;border-radius:8px;border:1px solid var(--cream-deep);display:block}.p-thumb img{width:100%;height:100%;object-fit:cover}.p-body{flex:1;min-width:0;display:block}.post-card .post-meta{margin-bottom:6px;gap:8px}.post-card .post-meta .cat{padding:2px 8px;font-size:11px}.post-card h2{font-size:15px;line-height:1.65;margin:0 0 6px}.post-card p{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;font-size:12px;line-height:1.8;margin:0 0 6px;color:var(--muted)}.post-card .more{font-size:11.5px}@media(min-width:680px){.blog-grid{display:grid;grid-template-columns:1fr 1fr;column-gap:36px}.post-card{padding:20px 0}}.blog-group{scroll-margin-top:76px}.cat-nav{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 22px}.cat-nav a{font-family:"Noto Serif JP",serif;font-size:12px;letter-spacing:.08em;color:var(--green);background:var(--cream);border:1px solid var(--line);border-radius:999px;padding:8px 15px;transition:background .25s ease,color .25s ease}.cat-nav a:hover{background:var(--gold);color:var(--on-gold);border-color:var(--gold)}.new-posts{border:1px solid var(--line);background:var(--cream-warm);border-radius:10px;padding:16px 18px 8px;margin-bottom:44px}.new-posts .np-h{display:flex;align-items:center;gap:9px;margin-bottom:8px;font-family:"Cormorant Garamond","Noto Serif JP",serif;font-style:italic;font-size:13px;letter-spacing:.22em;color:var(--gold)}.new-posts .np-h .moon{width:13px;height:13px}.new-posts a{display:flex;align-items:baseline;gap:10px;padding:9px 2px;border-top:1px solid rgba(184,151,90,.18);font-size:13px;line-height:1.7;color:var(--ink)}.new-posts a:first-of-type{border-top:none}.new-posts a:hover{color:var(--gold)}.new-posts .np-date{flex:none;font-family:"Cormorant Garamond",serif;font-size:11px;letter-spacing:.08em;color:var(--muted)}.new-posts .np-new{flex:none;font-family:"Cormorant Garamond",serif;font-style:italic;font-size:10px;letter-spacing:.14em;color:var(--gold)}@keyframes sHeroMoon{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}.s-hero::before{animation:sHeroMoon 9s ease-in-out infinite}@media (prefers-reduced-motion:reduce){.s-hero::before{animation:none}}
+@media (max-width:767px){body{font-size:16px}.article p,.article li{font-size:16px;line-height:2.05}.article .callout{font-size:15px;line-height:2.0}.article h2{font-size:21px;margin:44px 0 16px}.article h3{font-size:18px;color:var(--green);margin:34px 0 12px}.cta-block p{font-size:15px;line-height:2.0}.post-card p{font-size:13px;line-height:1.85}.post-card h2{font-size:16px}.related .r-title{font-size:15.5px}.s-foot .links{gap:2px}.s-foot .links a{min-height:44px;display:inline-flex;align-items:center;font-size:14px}.s-back{min-height:44px;display:inline-flex;align-items:center}.s-top .brand,.s-line{min-height:44px;display:inline-flex;align-items:center}.share-btn,.js-share,[data-share]{min-height:44px;display:inline-flex;align-items:center}.cat-nav a{min-height:44px;display:inline-flex;align-items:center;font-size:13px}.new-posts a{min-height:44px;align-items:center;font-size:13.5px}.doc p,.doc li{font-size:16px;line-height:2.05}.spec-row dd{font-size:15.5px}}
+/* === コントラスト最適化：実測にもとづき背景の明暗でゴールドを使い分け（--gold #B8975A は面の色として不変） === */
+/* 明るい背景（生成り・白）の上：濃いゴールド #725B31 */
+.article .post-meta .cat,.post-card .post-meta .cat,.article .post-meta .rtime,
+.article h2 .idx,.article .callout strong,.article strong,
+.related .related-h,.related .r-cat,.post-card .more,.group-h .en,
+.new-posts .np-h,.new-posts .np-new,.cat-nav a,.doc h2,.spec-row dt,
+.cw-share,.btn .price{color:var(--gold-ink)}
+/* 明るい背景の上の補助テキスト：本文補助色（AA達成済み） */
+.s-back,.article .post-meta .date,.post-card .post-meta .date{color:var(--muted)}
+/* ゴールド面（ボタン）の上：濃い深緑 */
+.s-line{color:var(--on-gold)}
+/* 深緑背景の上：明るいゴールド #CEB78D */
+.s-hero .kicker,.s-hero-cat{color:#E6DBC6}
+.cta-block h3,.cta-block .fine,.s-foot .tag,.s-foot .links a{color:var(--gold-lift)}
+
+/* 追補：実測で残った要素 */
+.cw-share,.cw-share *{color:var(--gold-ink)}
+.btn .price,.btn .price *{color:var(--on-gold);opacity:1}
+.s-line,.s-line *{color:var(--on-gold)}
+/* カテゴリバッジ：日本語ラベルでも折り返さない */
+.article .post-meta .cat,.post-card .post-meta .cat{white-space:nowrap;flex:none}
+.article .post-meta,.post-card .post-meta{flex-wrap:wrap;row-gap:6px}
+.related .r-cat{white-space:nowrap}
+
+/* --- アクセシビリティ（2026-08-06 追加） --- */
+/* 目次リンクで飛んだ見出しが sticky ヘッダー(約71px)に隠れないようにする。WCAG 2.2 / 2.4.11 */
+h1,h2,h3,h4,[id]{scroll-margin-top:88px}
+/* 本文へスキップ。キーボード操作でフォーカスしたときだけ現れる */
+.skip-link{position:absolute;left:8px;top:-56px;z-index:200;padding:10px 18px;border-radius:2px;background:var(--gold);color:var(--on-gold);font-family:var(--serif-jp);font-size:14px;letter-spacing:.06em;transition:top .18s ease}
+.skip-link:focus{top:8px}
+@media (prefers-reduced-motion:reduce){.skip-link{transition:none}}
+
+/* 読了時間は「約5分で読めます」と数字が漢字に挟まる。
+   Cormorant はオールドスタイル数字（1がローマ数字のI、3と5がベースラインより沈む）で
+   和文と高さが合わないため、ここだけ和文書体にそろえる。
+   font-variant-numeric:lining-nums では直らない（サブセットにライニング数字が無い）。 */
+.article .post-meta .rtime,.post-card .post-meta .rtime{font-family:var(--serif-jp);letter-spacing:.08em}
+
+/* CTAの「初回体験20%OFF（自動適用）」は数字が和文に挟まる。
+   Cormorant のオールドスタイル数字は漢字と高さが合わないため和文書体にそろえる。 */
+.btn .price{font-family:var(--serif-jp);font-style:normal}
+
+/* フッターのリンクは指で押す。トップと同じく縦の当たりを広げる（モバイル最適化 2026-08-06） */
+footer a{display:inline-block;padding:11px 2px}
+
+/* 日本語の折り返しを文節で行う（体系書 第2章）。
+   text-wrap:balance だけでは「酒々井」が「酒々／井」で割れてしまうため。
+   word-break:auto-phrase は対応ブラウザでのみ効き、非対応では従来どおり折れる（害はない）。 */
+h1,h2,h3,h4,.hero-sub,.hero-desc,.lead,.sc-title,.oil-phase,.oil-catch{word-break:auto-phrase}
+/* 本文は孤立行（1文字だけ残る行）を避ける */
+p,li,dd{text-wrap:pretty}
+
+/* 日本語の禁則。長音符「ー」や小書き仮名が行頭に来るのを防ぐ（体系書 第2章） */
+html{line-break:strict}
+/* 本文も文節で折る。「確実で／す。」のような孤立行を防ぐ */
+/* .callout は div なので p,li,dd から漏れていて、「人とすれ／違う」「すっぴ／んでも」
+   のように語中で割れていた（2026-08-12 実測）。ブロック要素なので最小幅の問題は起きない。 */
+p,li,dd,.lead,.big-lead,.hero-sub,.access-lead,.callout,.see-also,.note,.article .a{word-break:auto-phrase}
+
+/* 見出しの折り返しは balance ではなく pretty を使う。
+   Chrome では text-wrap:balance が word-break:auto-phrase を無効化してしまい、
+   「むくみと脚の重だる／さ」「朝起きたとき、あ／ごが」のように語の途中で割れる。
+   pretty なら auto-phrase が効いて文節で折れ、孤立行も避けられる（2026-08-07 実測）。 */
+/* 関連記事・新着のタイトルは span なので h1〜h4 の auto-phrase 指定から漏れていた。
+   そのため「たまる場／所」「という選／択」のように2字の熟語が割れていた。 */
+.related .r-title,.j-title,.new-posts a{word-break:auto-phrase}
+/* .new-posts a は flex 行。auto-phrase を足すと最小幅が「文節ぶん」に広がるため、
+   折り返しを許可して 320px でもはみ出さないようにする（実測 2026-08-07）。 */
+.new-posts a{flex-wrap:wrap}
+.p-body h2,.post-card h2,.j-title,.article h2,.article h3{text-wrap:pretty}
+
+/* Chrome の日本語分割が「お買い／物」「通うと／いう」のように語を割ってしまう
+   ごく一部の見出しだけ、その語を折り返し禁止にして保護する。 */
+.nb{white-space:nowrap}
+
+/* 記事見出しの行送り。body の 1.95 を継いでいて、2行になると
+   行同士が離れすぎて1つの見出しに見えなかった。 */
+/* .article h2 は .idx と本文の flex 行。auto-phrase で最小幅が広がるので、
+   320px でも収まるよう折り返しを許可する。 */
+.article h2{line-height:1.6;flex-wrap:wrap}
+.article h3{line-height:1.65}
+
+/* 見出し番号「01」と日付「2026.08.03」も Cormorant のオールドスタイル数字で、
+   0 が小文字の o のように沈んで和文と高さが合わない。rtime と同じく和文書体にそろえる。 */
+.article h2 .idx,
+.article .post-meta .date,.post-card .post-meta .date,
+.new-posts .np-date{font-family:var(--serif-jp)}
+
+/* NEWバッジは新着リストの先頭2件だけに出す（2026-09-07）。
+   .new-posts の子は .np-h（div）と記事の <a> のみ。:nth-of-type は <a> だけを
+   数えるため、HTMLを触らずに済む。記事を先頭に足せばNEWが自動的に移動する。
+   white-space:nowrap は、タイトルが折り返したときにNEWが下へ落ちるのを防ぐため。 */
+.new-posts .np-new{display:none}
+.new-posts > a:nth-of-type(-n+2) .np-new{display:inline;white-space:nowrap;margin-left:8px}
+
+/* ---------- アイコン（線幅1.5・currentColor・24×24） ----------
+   絵文字（🚃 📍）と文字記号（☽ ☾）を置き換えたもの。
+   端末やフォントで形が変わらず、前後の文字色をそのまま継ぐ。 */
+.ico{width:1.15em;height:1.15em;flex:none;vertical-align:-.2em;
+     fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.ico-moon{fill:currentColor;stroke:none}
+
+/* ボタンの押下・キーボード操作時。以前はどちらも見た目が変わらなかった。 */
+.btn:active{transform:translateY(1px);filter:brightness(.94)}
+.btn:focus-visible{outline:2px solid var(--green,#3D4F3E);outline-offset:3px}
+.btn-ghost:focus-visible{outline-color:var(--gold,#B8975A)}
+/* タップ領域44px（2026-10-26）。拠点ページだけ対応済みで、記事・固定ページが未対応だった */
+.doc p a,.doc li a,.spec-row dd a,.small a,.crumbs a,.rel-links a,.note a,.s-wrap p a,.s-wrap li a{display:inline-block;padding:11px 6px;margin:0 -6px;min-height:44px;line-height:22px}
+
+/* ===== 2026-12-05 全ページ点検にもとづく共通修正（concierge.css 末尾／site.css 末尾に同じものを追記） ===== */
+/* A. 和文に斜体をかけない（和文フォントに斜体はなく、機械的に傾くだけ） */
+.toc summary,.article .callout strong,.rtime,.post-card .more,.new-posts .np-h,.new-posts .np-new,
+.article h2 .idx,.btn .price,a[style*="italic"],.shot .tag,.journal .head h2{font-style:normal !important}
+/* B. 12px未満の文字を引き上げる */
+.s-foot .tag,footer .tag{font-size:12px;letter-spacing:.14em}
+.s-foot .copy,footer .copy{font-size:12px;letter-spacing:.14em;color:rgba(245,240,232,.62)}
+.article .post-meta,.post-card .post-meta,.post-card .post-meta .cat,.related .r-cat,
+.new-posts .np-date,.new-posts .np-new,.cw-share,.s-hero .kicker,.group-h .en{font-size:12px}
+.cta-block .fine,.closing .btn-meta{font-size:13px;letter-spacing:.06em}
+.post-card .more{font-size:13px}
+/* C. 生成り背景の上の金色文字（#B8975A, 約2.6:1）を濃い金（#725B31, 約6:1）へ */
+.article .post-meta,.post-card .post-meta,.related .r-cat,.post-card .more,.new-posts .np-h,
+.new-posts .np-new,.article h2 .idx,.article .callout strong,.group-h .en{color:#725B31}
+.post-card .post-meta .cat{border-color:rgba(114,91,49,.45)}
+/* D. 文中リンクの行間が開く不具合（44pxのタップ領域指定が文中リンクにもかかっていた）。
+      文中リンクは行内に戻し、下線と色をブランドに合わせる（既定の青をやめる） */
+html .wrap p a,html .wrap li a,html .note a,html .small a,html .article p a,html .menu-note a,
+html .price td a,html .faq .a a,html .card p a{display:inline;min-height:0;padding:0;line-height:inherit;
+  color:#3D4F3E;text-decoration:underline;text-decoration-color:rgba(184,151,90,.8);text-underline-offset:3px}
+/* 関連ページ：区切りの「／」が行頭に残らないよう、リンクを並べるだけにする */
+html .rel-links{display:flex;flex-wrap:wrap;align-items:center;gap:0 18px}
+html .rel-links a{display:inline-flex;align-items:center;min-height:44px;padding:0}
+/* E. フッター：語の途中で折り返さない／固定バー用の下余白で生成りの帯が出ないように */
+footer p,footer .tag,.s-foot .tag{word-break:auto-phrase;text-wrap:balance}
+body{padding-bottom:0 !important}
+/* F. 料金表の駅名がセルからはみ出す（千葉の行） */
+@media (max-width:480px){table.price td .nb{font-size:13px;letter-spacing:.01em}}
+/* G. CTA の下に差し込まれる注記を、見出し・本文と詰まらないように */
+.cw-cta-note{margin-top:14px !important;opacity:.9}
+.stick-cta .cw-cta-note-s{display:none}
+.stick-cta .btn{height:52px}
+/* H. ブログ検索欄のプレースホルダーが途中で切れる */
+input[type=search]::placeholder{font-size:13px;letter-spacing:.02em}
+/* I. 取りこぼしの補正（詳細度の高い既存指定に勝たせる） */
+.article .post-meta .rtime{font-size:12px !important;font-style:normal !important}
+.cw-toc summary,.journal-more a{font-style:normal !important}
+.cw-nav-line span{font-size:13px !important}
+.mid-cta-note{font-size:13px !important}
+/* J. 料金表の最寄り駅：駅ごとに1行にし、「／」だけが行に残らないように */
+@media (max-width:480px){
+  table.price td span:has(>.nb){font-size:0 !important;display:block}
+  table.price td span:has(>.nb)>.nb{display:block;font-size:13px;letter-spacing:.01em;white-space:normal;line-height:1.7}
+}

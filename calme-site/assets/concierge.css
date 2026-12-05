@@ -1,0 +1,82 @@
+/* Calme — 追従CTA・サブページのメニュー・記事の読了バーと目次・ブログ検索。
+   2026-10-26：コンシェルジュ（チャット）のUIを撤去した。ファイル名は据え置き。 */
+.s-top .brand{margin-right:auto}.cw-menu-btn{flex:none;margin-left:14px;width:44px;height:44px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;background:none;border:0;cursor:pointer;padding:0}.cw-menu-btn span{display:block;width:22px;height:1.5px;background:#F5F0E8;border-radius:2px;transition:opacity .2s ease}.cw-menu-btn:hover span{opacity:.7}.cw-nav{position:fixed;inset:0;z-index:90;background:rgba(40,53,41,.97);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;opacity:0;pointer-events:none;transition:opacity .45s ease;padding:32px 24px}.cw-nav.cw-nav-open{opacity:1;pointer-events:auto}.cw-nav-close{position:absolute;top:18px;right:18px;width:44px;height:44px;border-radius:50%;color:rgba(245,240,232,.8);font-size:16px;border:1px solid rgba(245,240,232,.25);background:none;cursor:pointer}.cw-nav-list{display:flex;flex-direction:column;align-items:center;gap:4px;margin-bottom:22px}.cw-nav-list a{font-family:"Noto Serif JP",serif;font-size:17px;letter-spacing:.16em;color:#F5F0E8;text-decoration:none;padding:11px 20px;transition:color .25s ease}.cw-nav-list a:hover{color:#C9AD78}.cw-nav-line{display:flex;flex-direction:column;align-items:center;gap:4px;width:100%;max-width:300px;padding:14px 30px;border-radius:2px;background:#B8975A;color:#1F2A20;text-decoration:none;font-family:"Noto Serif JP",serif;font-size:15px;font-weight:600;letter-spacing:.1em;box-shadow:0 14px 34px -14px rgba(184,151,90,.8)}.cw-nav-line span{font-size:11px;font-weight:400;letter-spacing:.08em;opacity:1;color:#1F2A20}html.calme-night{--cream:#EDE5D4;--cream-warm:#E6DCC7;--cream-deep:#D9CDB4}html.calme-night body{background:var(--cream)}.rtime{font-family:"Cormorant Garamond","Noto Serif JP",serif;font-style:italic;font-size:11px;letter-spacing:.14em;color:#B8975A;white-space:nowrap}.cw-progress{--prog:0;position:fixed;top:0;left:0;right:0;height:2px;z-index:95;background:rgba(184,151,90,.18);pointer-events:none}.cw-progress::before{content:"";display:block;height:100%;width:calc(var(--prog) * 100%);background:linear-gradient(to right,#B8975A,#C9AD78);transition:width .25s ease-out}.cw-toc{margin:0 0 30px;border:1px solid rgba(184,151,90,.35);border-radius:10px;background:#EFE7DA;padding:4px 18px}.cw-toc summary{cursor:pointer;list-style:none;padding:12px 0;font-family:"Cormorant Garamond","Noto Serif JP",serif;font-style:italic;font-size:13px;letter-spacing:.26em;color:#725B31}.cw-toc summary::-webkit-details-marker{display:none}.cw-toc summary::after{content:" +";color:#725B31}.cw-toc[open] summary::after{content:" −"}.cw-toc nav{display:flex;flex-direction:column;padding:0 0 14px}.cw-toc a{font-family:"Noto Serif JP",serif;font-size:13px;line-height:1.7;letter-spacing:.04em;color:#2A322A;padding:11px 2px 11px 16px;position:relative;text-decoration:none;transition:color .3s ease}.cw-toc a::before{content:"";position:absolute;left:2px;top:50%;transform:translateY(-50%);width:5px;height:5px;border-radius:50%;background:rgba(184,151,90,.35);transition:background .3s ease,box-shadow .3s ease}.cw-toc a.on{color:#3D4F3E;font-weight:600}.cw-toc a.on::before{background:#B8975A;box-shadow:0 0 6px rgba(184,151,90,.7)}.cw-toc a:hover{color:#B8975A}.cw-share{position:relative;margin-left:auto;flex:none;cursor:pointer;min-height:44px;display:inline-flex;align-items:center;font-family:"Noto Serif JP",serif;font-size:11px;letter-spacing:.08em;color:#725B31;background:none;border:1px solid rgba(184,151,90,.5);border-radius:999px;padding:5px 12px;text-transform:none;transition:background .25s ease,color .25s ease}.cw-share:hover{background:#B8975A;color:#fff}.blog-search{position:relative;margin:0 0 18px}.blog-search input{width:100%;box-sizing:border-box;font-family:"Noto Serif JP",serif;font-size:14px;letter-spacing:.04em;color:#2A322A;background:#fff;border:1px solid rgba(184,151,90,.4);border-radius:999px;padding:13px 20px 13px 44px;outline:none;transition:border-color .25s ease,box-shadow .25s ease}.blog-search input:focus{border-color:#B8975A;box-shadow:0 0 0 3px rgba(184,151,90,.12)}.blog-search input::placeholder{color:#9aa093}.blog-search::before{content:"";position:absolute;left:18px;top:50%;transform:translateY(-50%);width:13px;height:13px;border:1.5px solid #B8975A;border-radius:50%;box-shadow:5px 6px 0 -4px #B8975A;pointer-events:none}#blogSearchNote{display:none;margin:0 0 22px;font-size:13px;letter-spacing:.06em;color:#6E7568}@media (prefers-reduced-motion:reduce){.cw-nav{transition:none}.cw-progress::before{transition:none}}
+
+/* 追従CTA。トップページはインラインで持っているが、サブページには無かった。
+   表示の80.5%がモバイルなので、スクロール中もLINE導線を残す（2026-09-07）。
+   実高は concierge.js が --stick-cta-h に入れる。 */
+:root{--stick-cta-h:120px}
+/* 画面下の導線。LINEボタン1本だけ。
+   高さは72pxにセーフエリアを足した分。 */
+.stick-cta{position:fixed;left:0;right:0;bottom:0;z-index:60;background:rgba(245,240,232,.97);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);border-top:1px solid #E6DCC9;box-shadow:0 -12px 24px -18px rgba(31,42,32,.35);padding:8px 16px calc(8px + env(safe-area-inset-bottom));display:flex;gap:8px;align-items:stretch;transform:translateY(120%);transition:transform .25s cubic-bezier(.2,.7,.2,1);pointer-events:none}
+.stick-cta.show{transform:translateY(0);pointer-events:auto}
+.stick-cta .btn{margin:0;flex:3 1 0;min-width:0;display:inline-flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;height:56px;padding:0 12px;line-height:1.35;background:linear-gradient(160deg,#D0B379 0%,#B8975A 46%,#AE8D51 100%);color:#1F2A20;font-family:"Noto Serif JP",serif;font-weight:600;font-size:15px;letter-spacing:.06em;border-radius:2px;text-decoration:none;box-shadow:0 12px 32px -14px rgba(31,42,32,.4),0 1px 0 rgba(255,255,255,.15) inset}
+.stick-cta .btn .btn-main{display:inline-flex;align-items:center;gap:8px}
+/* 注記は和文フォント・13px。欧文フォントの数字（20%OFF）は高さが揃わず、
+   12pxでは小さすぎた（2026-09-29） */
+.stick-cta .btn small{opacity:1;line-height:1.35;font-family:"Noto Serif JP",serif;font-size:13px;letter-spacing:.06em;opacity:1}
+@media (prefers-reduced-motion:reduce){.stick-cta{transition:none}}
+/* 押せる範囲を44px相当に広げる（見た目の枠はそのまま）2026-09-14 */
+.cw-share::after{content:"";position:absolute;inset:-6px -4px}
+
+.stick-cta .btn:active{transform:translateY(1px);filter:brightness(.94)}
+.stick-cta .btn:focus-visible{outline:2px solid #F5F0E8;outline-offset:3px}
+
+/* PC幅では中央に寄せる（モバイルは画面いっぱい） */
+@media(min-width:768px){
+  .stick-cta{justify-content:center}
+  .stick-cta .btn{flex:0 1 420px}
+}
+/* LINEボタン直前の一文（2026-11-22 施策1）。ボタンとセットで見えるよう、間を詰める */
+.cw-cta-note{margin:0 auto 10px;max-width:30em;font-size:13px;line-height:1.8;letter-spacing:.04em;position:relative}
+.cta-block .cw-cta-note,.mid-cta-act .cw-cta-note{margin:0 auto 10px;font-size:13px;line-height:1.8}
+.hero-cta .cw-cta-note{margin:0 0 -4px}
+.stick-cta{flex-wrap:wrap;row-gap:4px}
+.stick-cta .cw-cta-note-s{flex:1 0 100%;max-width:none;margin:0;font-size:11.5px;line-height:1.5;letter-spacing:.02em;text-align:center;color:#2A332B}
+.cw-cta-note+a.btn{margin-top:0}
+.closing .wrap p.cw-cta-note{margin:0 auto 10px}
+
+/* ===== 2026-12-05 全ページ点検にもとづく共通修正（concierge.css 末尾／site.css 末尾に同じものを追記） ===== */
+/* A. 和文に斜体をかけない（和文フォントに斜体はなく、機械的に傾くだけ） */
+.toc summary,.article .callout strong,.rtime,.post-card .more,.new-posts .np-h,.new-posts .np-new,
+.article h2 .idx,.btn .price,a[style*="italic"],.shot .tag,.journal .head h2{font-style:normal !important}
+/* B. 12px未満の文字を引き上げる */
+.s-foot .tag,footer .tag{font-size:12px;letter-spacing:.14em}
+.s-foot .copy,footer .copy{font-size:12px;letter-spacing:.14em;color:rgba(245,240,232,.62)}
+.article .post-meta,.post-card .post-meta,.post-card .post-meta .cat,.related .r-cat,
+.new-posts .np-date,.new-posts .np-new,.cw-share,.s-hero .kicker,.group-h .en{font-size:12px}
+.cta-block .fine,.closing .btn-meta{font-size:13px;letter-spacing:.06em}
+.post-card .more{font-size:13px}
+/* C. 生成り背景の上の金色文字（#B8975A, 約2.6:1）を濃い金（#725B31, 約6:1）へ */
+.article .post-meta,.post-card .post-meta,.related .r-cat,.post-card .more,.new-posts .np-h,
+.new-posts .np-new,.article h2 .idx,.article .callout strong,.group-h .en{color:#725B31}
+.post-card .post-meta .cat{border-color:rgba(114,91,49,.45)}
+/* D. 文中リンクの行間が開く不具合（44pxのタップ領域指定が文中リンクにもかかっていた）。
+      文中リンクは行内に戻し、下線と色をブランドに合わせる（既定の青をやめる） */
+html .wrap p a,html .wrap li a,html .note a,html .small a,html .article p a,html .menu-note a,
+html .price td a,html .faq .a a,html .card p a{display:inline;min-height:0;padding:0;line-height:inherit;
+  color:#3D4F3E;text-decoration:underline;text-decoration-color:rgba(184,151,90,.8);text-underline-offset:3px}
+/* 関連ページ：区切りの「／」が行頭に残らないよう、リンクを並べるだけにする */
+html .rel-links{display:flex;flex-wrap:wrap;align-items:center;gap:0 18px}
+html .rel-links a{display:inline-flex;align-items:center;min-height:44px;padding:0}
+/* E. フッター：語の途中で折り返さない／固定バー用の下余白で生成りの帯が出ないように */
+footer p,footer .tag,.s-foot .tag{word-break:auto-phrase;text-wrap:balance}
+body{padding-bottom:0 !important}
+/* F. 料金表の駅名がセルからはみ出す（千葉の行） */
+@media (max-width:480px){table.price td .nb{font-size:13px;letter-spacing:.01em}}
+/* G. CTA の下に差し込まれる注記を、見出し・本文と詰まらないように */
+.cw-cta-note{margin-top:14px !important;opacity:.9}
+.stick-cta .cw-cta-note-s{display:none}
+.stick-cta .btn{height:52px}
+/* H. ブログ検索欄のプレースホルダーが途中で切れる */
+input[type=search]::placeholder{font-size:13px;letter-spacing:.02em}
+/* I. 取りこぼしの補正（詳細度の高い既存指定に勝たせる） */
+.article .post-meta .rtime{font-size:12px !important;font-style:normal !important}
+.cw-toc summary,.journal-more a{font-style:normal !important}
+.cw-nav-line span{font-size:13px !important}
+.mid-cta-note{font-size:13px !important}
+/* J. 料金表の最寄り駅：駅ごとに1行にし、「／」だけが行に残らないように */
+@media (max-width:480px){
+  table.price td span:has(>.nb){font-size:0 !important;display:block}
+  table.price td span:has(>.nb)>.nb{display:block;font-size:13px;letter-spacing:.01em;white-space:normal;line-height:1.7}
+}
