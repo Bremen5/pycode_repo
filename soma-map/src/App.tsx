@@ -14,11 +14,20 @@ const TABS: { id: Tab; label: string; sub: string; icon: string }[] = [
 
 export default function App() {
   const store = useAppStore()
-  const [tab, setTab] = useState<Tab>(() => (location.hash.slice(1) as Tab) || 'customer')
+  const [tab, setTab] = useState<Tab>(() => { const h = location.hash.slice(1) as Tab; return TABS.some((t) => t.id === h) ? h : 'customer' })
   const [toast, setToast] = useState<string | null>(null)
   const prev = useRef({ maps: store.state.maps.length, fb: store.state.feedback.length })
 
-  useEffect(() => { history.replaceState(null, '', `#${tab}`); window.scrollTo({ top: 0, behavior: 'smooth' }) }, [tab])
+  const [armReset, setArmReset] = useState(false)
+  useEffect(() => { if (!armReset) return; const t = setTimeout(() => setArmReset(false), 3000); return () => clearTimeout(t) }, [armReset])
+  useEffect(() => {
+    try { history.replaceState(null, '', `#${tab}`) } catch { /* sandboxed */ }
+    window.scrollTo({ top: 0, behavior: 'smooth' })
+  }, [tab])
+  useEffect(() => {
+    const onHash = () => { const h = location.hash.slice(1) as Tab; if (TABS.some((t) => t.id === h)) setTab(h) }
+    window.addEventListener('hashchange', onHash); return () => window.removeEventListener('hashchange', onHash)
+  }, [])
 
   // Toast on cross-view events
   useEffect(() => {
@@ -61,8 +70,8 @@ export default function App() {
 
           <div className="ml-auto flex items-center gap-3 text-[11px] text-slate-400">
             <span className="hidden items-center gap-1.5 md:flex"><span className="h-1.5 w-1.5 animate-pulse rounded-full bg-teal-400" />Demo mode・データはブラウザに保存</span>
-            <button onClick={() => { if (confirm('デモデータを初期状態に戻しますか？')) { store.reset(); setTab('customer') } }}
-              className="rounded-md border border-slate-700 px-2 py-1 hover:border-slate-500 hover:text-white">リセット</button>
+            <button onClick={() => { if (armReset) { store.reset(); setTab('customer'); setArmReset(false); setToast('デモデータを初期状態に戻しました') } else setArmReset(true) }}
+              className={`rounded-md border px-2 py-1 transition ${armReset ? 'border-amber-400 bg-amber-400 text-slate-900' : 'border-slate-700 hover:border-slate-500 hover:text-white'}`}>{armReset ? 'もう一度押すとリセット' : 'リセット'}</button>
           </div>
         </div>
       </header>

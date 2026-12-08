@@ -37,7 +37,7 @@ function load(): AppState {
 export function useAppStore() {
   const [state, setState] = useState<AppState>(load)
 
-  useEffect(() => { localStorage.setItem(KEY, JSON.stringify(state)) }, [state])
+  useEffect(() => { try { localStorage.setItem(KEY, JSON.stringify(state)) } catch { /* storage unavailable */ } }, [state])
 
   const setDraft = useCallback((draft: AppState['draft']) => setState((s) => ({ ...s, draft })), [])
 
@@ -104,7 +104,7 @@ export function useAppStore() {
     })
   }, [])
 
-  const reset = useCallback(() => { localStorage.removeItem(KEY); setState(initial()) }, [])
+  const reset = useCallback(() => { try { localStorage.removeItem(KEY) } catch { /* ignore */ } setState(initial()) }, [])
 
   return { state, setDraft, submitMap, submitFeedback, reset }
 }
