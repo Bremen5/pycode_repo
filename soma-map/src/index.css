@@ -1,0 +1,32 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", "Yu Gothic UI", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", "SFMono-Regular", ui-monospace, monospace;
+}
+
+html, body, #root { min-height: 100%; }
+body {
+  @apply bg-slate-50 text-slate-800 antialiased;
+  font-feature-settings: "palt";
+}
+
+@keyframes flash {
+  0% { background-color: rgb(20 184 166 / 0.22); }
+  100% { background-color: transparent; }
+}
+.flash { animation: flash 1.6s ease-out; }
+
+@keyframes rise {
+  0% { opacity: 0; transform: translateY(6px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+.rise { animation: rise .35s ease-out both; }
+
+@keyframes pulse-ring {
+  0% { r: 9; opacity: .7; }
+  100% { r: 20; opacity: 0; }
+}
+.pulse-ring { animation: pulse-ring 1.8s ease-out infinite; }
+
+input[type="range"] { accent-color: #0d9488; }
