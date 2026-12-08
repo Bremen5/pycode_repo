@@ -1,0 +1,46 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html { -webkit-text-size-adjust: 100%; }
+  body { @apply bg-paper text-ink font-sans antialiased; font-feature-settings: 'palt' 1; word-break: auto-phrase; }
+  h1, h2, h3 { text-wrap: balance; }
+  .num { font-family: 'IBM Plex Sans', 'Zen Kaku Gothic New', system-ui, sans-serif; font-variant-numeric: tabular-nums; font-feature-settings: 'tnum' 1; }
+  :focus-visible { outline: 2px solid #3A6FB5; outline-offset: 2px; border-radius: 6px; }
+}
+
+@layer components {
+  .panel { @apply bg-white rounded-2xl border border-line; }
+  .btn { @apply inline-flex items-center justify-center gap-2 rounded-full px-5 h-11 text-[15px] font-medium transition-colors disabled:opacity-40 disabled:cursor-not-allowed; }
+  .btn-primary { @apply btn bg-ink text-white hover:bg-[#1d3a66]; }
+  .btn-teal { @apply btn bg-teal text-white hover:bg-teal-deep; }
+  .btn-ghost { @apply btn border border-line bg-white text-ink hover:border-ink-3; }
+  .chip { @apply inline-flex items-center rounded-full border px-3.5 h-9 text-sm transition-colors; }
+  .seg { @apply inline-flex max-w-full overflow-x-auto rounded-full bg-paper p-1 border border-line; }
+  .seg > button { @apply rounded-full px-3.5 h-8 text-sm text-ink-2 transition-colors whitespace-nowrap shrink-0; }
+  .seg > button[aria-pressed='true'] { @apply bg-white text-ink shadow-[0_1px_2px_rgba(19,41,75,0.12)] font-medium; }
+  .h-section { @apply text-[17px] font-bold tracking-[0.02em]; }
+  .caption { @apply text-[13px] text-ink-3 leading-relaxed; }
+}
+
+.hotspot:focus-visible .ring { r: 12px; stroke: #3A6FB5; }
+.hotspot:hover .ring { r: 11px; }
+
+@media (prefers-reduced-motion: no-preference) {
+  .contour circle { transform-box: fill-box; transform-origin: center; animation: breathe 5.5s ease-in-out infinite; }
+  .breath-orb { transition: transform var(--breath-dur, 4s) cubic-bezier(.45,.05,.35,1); }
+  .sheet-in { animation: sheet .28s cubic-bezier(.2,.8,.2,1); }
+  .count-tick { animation: tick .6s ease-out; }
+}
+@keyframes breathe { 0%,100% { transform: scale(1); } 50% { transform: scale(1.06); } }
+@keyframes sheet { from { transform: translateY(16px); opacity: 0; } to { transform: none; opacity: 1; } }
+@keyframes tick { from { color: #256F6E; } to { color: inherit; } }
+
+@media print {
+  body { background: #fff; }
+  body * { visibility: hidden; }
+  #print-sheet, #print-sheet * { visibility: visible; }
+  #print-sheet { position: absolute; inset: 0; margin: 0; box-shadow: none; border: 0; }
+  @page { size: A4; margin: 12mm; }
+}
